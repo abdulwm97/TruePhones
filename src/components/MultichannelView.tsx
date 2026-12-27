@@ -538,7 +538,7 @@ const LiveChannelActivityCard = React.memo<{
                 {sp.label}
               </span>
               <span className="text-[8px] font-mono tabular-nums text-studio-400 leading-none">
-                {db <= -60 ? '—' : `${db.toFixed(0)}`}
+                {db <= -60 ? '--' : `${db.toFixed(0)}`}
               </span>
             </div>
           );

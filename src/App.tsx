@@ -663,7 +663,7 @@ export const App: React.FC = () => {
   const handleSelectSource = async (mode: AudioSourceMode) => {
     setAudioError(null);
     setSourceMode(mode);
-    // Live sources auto-connect immediately — no manual Play click required
+    // Live sources auto-connect immediately: no manual Play click required
     if (isPlaying || isLiveSource(mode)) {
       try {
         await audioEngine.setOutputDevice(selectedOutputDeviceId);
@@ -697,7 +697,7 @@ export const App: React.FC = () => {
     setAudioError(null);
     setSelectedDeviceId(deviceId);
     if (sourceMode === 'live-input') {
-      // Automatically connect/switch live input immediately — no Play click needed
+      // Automatically connect/switch live input immediately: no Play click needed
       try {
         await audioEngine.setOutputDevice(selectedOutputDeviceId);
         await audioEngine.startSource('live-input', deviceId || undefined);

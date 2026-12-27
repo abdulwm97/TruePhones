@@ -456,7 +456,7 @@ export const MonitorRoomView = React.memo<MonitorRoomViewProps>(({
                 ? 'Unpin current room + speaker from Favorites'
                 : canPinMore
                   ? 'Pin current room + speaker to Favorites'
-                  : 'Favorites full (6 max) — unpin one first'
+                  : 'Favorites full (6 max) - unpin one first'
             }
             className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md border text-[10px] font-mono shrink-0 whitespace-nowrap transition disabled:opacity-40 ${
               isCurrentPinned
@@ -617,7 +617,7 @@ export const MonitorRoomView = React.memo<MonitorRoomViewProps>(({
               </div>
             ) : (
               <span className="text-[10px] font-mono text-studio-500 truncate">
-                Drop 2ch/4ch studio BRIR .wav (up to 65,536 taps) — or load demo
+                Drop 2ch/4ch studio BRIR .wav (up to 65,536 taps), or load demo
               </span>
             )}
           </div>
@@ -924,7 +924,7 @@ export const MonitorRoomView = React.memo<MonitorRoomViewProps>(({
                               : {})
                           })
                         }
-                        title={`${p.label} (${Math.round(p.amount * 100)}% · ${p.bleedDb} @ 200 Hz) — ${p.hint}`}
+                        title={`${p.label} (${Math.round(p.amount * 100)}% · ${p.bleedDb} @ 200 Hz) - ${p.hint}`}
                         className={`px-1 py-0.5 rounded text-[10px] font-medium border truncate transition disabled:cursor-not-allowed ${
                           active
                             ? 'bg-cyan-500/20 text-cyan-300 border-cyan-500/50'

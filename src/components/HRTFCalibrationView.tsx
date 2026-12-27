@@ -224,7 +224,7 @@ export const HRTFCalibrationView = React.memo<HRTFCalibrationViewProps>(({
             Personalized HRTF &amp; Ear-Tuning Calibration
           </h1>
           <p className="text-xs text-studio-400">
-            Match the binaural head/pinna model to your own anatomy—or load a custom WAV / SOFA-JSON impulse response.
+            Match the binaural head/pinna model to your own anatomy, or load a custom WAV / SOFA-JSON impulse response.
           </p>
         </div>
         <button
@@ -582,7 +582,7 @@ export const HRTFCalibrationView = React.memo<HRTFCalibrationViewProps>(({
           </div>
         ) : (
           <div className="text-xs text-studio-500 font-mono bg-studio-950/40 border border-dashed border-studio-700 rounded-xl py-4 text-center">
-            No custom HRIR loaded — using real-time parametric Woodworth + Pinna HRTF model.
+            No custom HRIR loaded; using real-time parametric Woodworth + Pinna HRTF model.
           </div>
         )}
       </div>

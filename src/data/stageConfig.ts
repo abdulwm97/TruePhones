@@ -274,7 +274,7 @@ export const STAGE_CONFIGS: Record<string, EnvironmentStageConfig> = {
     ]
   },
 
-  // ── CARS (3) — Clean single-system backdrops (no fake hitboxes/dock) ────
+  // ── CARS (3): Clean single-system backdrops (no fake hitboxes/dock) ────
   'car-luxury': {
     envId: 'car-luxury',
     stageTitle: 'Luxury Sedan',
@@ -299,7 +299,7 @@ export const STAGE_CONFIGS: Record<string, EnvironmentStageConfig> = {
     groups: []
   },
 
-  // ── PHONES & PORTABLE (4) — Clean single-system backdrops ───────────────
+  // ── PHONES & PORTABLE (4): Clean single-system backdrops ───────────────
   'phone-flagship': {
     envId: 'phone-flagship',
     stageTitle: 'Flagship Stereo Phone',
@@ -332,7 +332,7 @@ export const STAGE_CONFIGS: Record<string, EnvironmentStageConfig> = {
     groups: []
   },
 
-  // ── CLUB & HOME (3) — 2 real DSP-wired listening modes on PA & TV ───────
+  // ── CLUB & HOME (3): 2 real DSP-wired listening modes on PA & TV ───────
   'venue-club-pa': {
     envId: 'venue-club-pa',
     stageTitle: 'Nightclub PA',

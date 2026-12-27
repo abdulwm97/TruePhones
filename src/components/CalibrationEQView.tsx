@@ -210,7 +210,7 @@ export const CalibrationEQView = React.memo<CalibrationEQViewProps>(({
     };
   }, [freqs, targetDb, measuredDb, combinedDb, correctionDb, plotW]);
 
-  // Real-time FFT spectrum animation overlay (updates SVG path directly via ref — zero React re-renders at 60 FPS)
+  // Real-time FFT spectrum animation overlay (updates SVG path directly via ref, zero React re-renders at 60 FPS)
   useEffect(() => {
     const pathEl = spectrumPathRef.current;
     if (!showSpectrum) {
@@ -323,7 +323,7 @@ export const CalibrationEQView = React.memo<CalibrationEQViewProps>(({
       onImportProfile(res.profile);
       setImportFeedback(
         `Imported "${res.profile.model}" (${res.profile.bands.length} bands)${
-          res.warnings.length ? ` — ${res.warnings[0]}` : ''
+          res.warnings.length ? ` - ${res.warnings[0]}` : ''
         }`
       );
     } else {

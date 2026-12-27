@@ -282,7 +282,7 @@ export const TransportMeterBar = React.memo<TransportMeterBarProps>(({
                 ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/50 hover:bg-emerald-500/30'
                 : 'bg-studio-850 text-amber-300 border-amber-500/40 hover:bg-studio-800'
             }`}
-            title={isPlaying ? 'Live monitoring active — click to pause/mute' : 'Click to reconnect live monitoring'}
+            title={isPlaying ? 'Live monitoring active - click to pause/mute' : 'Click to reconnect live monitoring'}
           >
             <span
               className={`w-2 h-2 rounded-full ${
@@ -546,7 +546,7 @@ export const TransportMeterBar = React.memo<TransportMeterBarProps>(({
                     (e.g., <i>Realtek</i> or <i>NVIDIA HDMI</i>).
                   </li>
                   <li>
-                    In TruePhones, pick <b>Win Audio (Loopback)</b> — live monitoring connects automatically.
+                    In TruePhones, pick <b>Win Audio (Loopback)</b>; live monitoring connects automatically.
                   </li>
                   <li>
                     Select your headphones / interface in the <b>Out:</b> dropdown at the bottom right.
@@ -672,7 +672,7 @@ const LiveMeterCluster = React.memo(() => {
         <div className="flex justify-between text-[10px] font-mono tabular-nums text-studio-400 mb-0.5">
           <span>IN{meters.inputChannels > 2 ? ` ${meters.inputChannels}CH` : ' LUFS'}</span>
           <span className="text-studio-100 font-medium truncate tabular-nums">
-            {meters.inLufs <= -69 ? '—' : `${meters.inLufs.toFixed(1)}`} dB
+            {meters.inLufs <= -69 ? '--' : `${meters.inLufs.toFixed(1)}`} dB
           </span>
         </div>
         <SegmentedMeterBar db={meters.inPeakDb} testId="segmented-meter-in" />
@@ -683,7 +683,7 @@ const LiveMeterCluster = React.memo(() => {
         <div className="flex justify-between text-[10px] font-mono tabular-nums text-studio-400 mb-0.5">
           <span>OUT TP</span>
           <span className={clipLatched ? 'text-rose-400 font-bold tabular-nums' : 'text-cyan-300 font-medium tabular-nums truncate'}>
-            {meters.outPeakDb <= -90 ? '—' : `${meters.outPeakDb.toFixed(1)}`} dB
+            {meters.outPeakDb <= -90 ? '--' : `${meters.outPeakDb.toFixed(1)}`} dB
           </span>
         </div>
         <div className="space-y-[2px]">
@@ -736,7 +736,7 @@ const LiveMeterCluster = React.memo(() => {
         <button
           type="button"
           onClick={resetClipAndHold}
-          title={clipLatched ? 'Output exceeded 0.0 dBTP — click to reset clip latch & peak hold' : 'Click to clear peak-hold ticks'}
+          title={clipLatched ? 'Output exceeded 0.0 dBTP - click to reset clip latch & peak hold' : 'Click to clear peak-hold ticks'}
           className={`px-1.5 py-1 rounded text-[10px] font-mono font-bold border transition ${
             clipLatched
               ? 'bg-rose-500/25 border-rose-500 text-rose-300 shadow-sm shadow-rose-500/30 animate-pulse'
@@ -762,7 +762,7 @@ const LiveLatencyReadout = React.memo(() => {
   return (
     <div className="hidden 2xl:flex items-center gap-1 text-[10px] font-mono tabular-nums text-studio-400 pl-0.5">
       <Activity className="w-3 h-3 text-emerald-400" />
-      <span>{latencyMs > 0 ? `${latencyMs.toFixed(1)}ms` : '—'}</span>
+      <span>{latencyMs > 0 ? `${latencyMs.toFixed(1)}ms` : '--'}</span>
     </div>
   );
 });

@@ -112,7 +112,7 @@ export const MiniBarView: React.FC<MiniBarViewProps> = ({
               title={
                 snap.populated
                   ? `Slot ${snap.label}: ${summary} (${idx + 1})`
-                  : `Slot ${snap.label}: Empty — Click to store`
+                  : `Slot ${snap.label}: Empty - Click to store`
               }
               onClick={(e) => {
                 if (e.shiftKey || !snap.populated) onStoreSnapshot(idx);

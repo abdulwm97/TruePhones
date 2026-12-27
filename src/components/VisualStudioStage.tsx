@@ -549,7 +549,7 @@ export const VisualStudioStage = React.memo<VisualStudioStageProps>(({
                       <button
                         type="button"
                         aria-pressed={selected}
-                        title={`${group.label} — Right-click for ±3.0 dB trim`}
+                        title={`${group.label} - Right-click for ±3.0 dB trim`}
                         onClick={() => handleSelectGroup(group)}
                         onContextMenu={(e) => {
                           e.preventDefault();

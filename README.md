@@ -1,10 +1,10 @@
-# TruePhones — Open Headphone Calibration, Personalized HRTF & Spatial Monitoring
+# TruePhones - Open Headphone Calibration, Personalized HRTF & Spatial Monitoring
 
 A clean, modern recreation of the **Realphones 2** workflow designed to fix its most common disadvantages and add the most consistently requested features.
 
 Delivered in **two formats** sharing the same DSP architecture and acoustic presets:
-1. **Desktop App** (`Electron + React + TypeScript + Web Audio AudioWorklet`) — builds and runs immediately with Node.js.
-2. **Native DAW Plugin** (`vst3/` — C++20 / JUCE 8 `VST3` + `Standalone`) — ready to compile on Windows & macOS via CMake or GitHub Actions.
+1. **Desktop App** (`Electron + React + TypeScript + Web Audio AudioWorklet`) - builds and runs immediately with Node.js.
+2. **Native DAW Plugin** (`vst3/` - C++20 / JUCE 8 `VST3` + `Standalone`) - ready to compile on Windows & macOS via CMake or GitHub Actions.
 
 ---
 

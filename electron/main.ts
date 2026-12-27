@@ -22,7 +22,7 @@ function createWindow(): void {
     minWidth: 1100,
     minHeight: 720,
     backgroundColor: '#0a0d12',
-    title: 'TruePhones — Precision Headphone & Spatial Monitoring',
+    title: 'TruePhones - Precision Headphone & Spatial Monitoring',
     autoHideMenuBar: true,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),

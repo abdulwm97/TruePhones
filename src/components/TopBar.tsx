@@ -255,7 +255,7 @@ export const TopBar = React.memo<TopBarProps>(({
             type="button"
             data-testid="quick-switcher-btn"
             onClick={onOpenQuickSwitcher}
-            title="Quick-Switcher — search all 41 rooms & speakers (Ctrl+K)"
+            title="Quick-Switcher - search all 41 rooms & speakers (Ctrl+K)"
             aria-label="Open Quick-Switcher"
             className="w-7 h-7 rounded-lg flex items-center justify-center bg-studio-850 hover:bg-studio-800 border border-studio-700/80 hover:border-cyan-500/50 text-studio-300 hover:text-cyan-300 transition shrink-0"
           >
@@ -283,8 +283,8 @@ export const TopBar = React.memo<TopBarProps>(({
               const isActive = activeSnapshotIdx === idx;
               const summary = formatSnapshotSummary(snap.state);
               const slotTitle = snap.populated
-                ? `Slot ${snap.label}: ${summary} (Key: ${idx + 1}) — Click to recall · Shift+Click / Right-Click to overwrite`
-                : `Slot ${snap.label}: Empty (Key: ${idx + 1}) — Click or Right-Click to store current setup`;
+                ? `Slot ${snap.label}: ${summary} (Key: ${idx + 1}) - Click to recall · Shift+Click / Right-Click to overwrite`
+                : `Slot ${snap.label}: Empty (Key: ${idx + 1}) - Click or Right-Click to store current setup`;
               return (
                 <button
                   key={snap.label}
