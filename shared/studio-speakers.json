@@ -1,0 +1,192 @@
+[
+  {
+    "id": "nearfields",
+    "name": "Active 2-Way Nearfields",
+    "shortLabel": "Nearfields",
+    "description": "Tight, phase-coherent 2-way reference nearfields for detailed vocal, EQ, and transient decisions.",
+    "lowCutHz": 38,
+    "highCutHz": 20000,
+    "stereoWidth": 1,
+    "monoSum": false,
+    "dispersionAngleDeg": 60,
+    "makeupGainDb": 0,
+    "colorationBands": [
+      {
+        "id": "sp-nf-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 140,
+        "gainDb": 0.3,
+        "q": 1.4
+      },
+      {
+        "id": "sp-nf-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2800,
+        "gainDb": 0.2,
+        "q": 1.8
+      }
+    ]
+  },
+  {
+    "id": "white-cone",
+    "name": "Classic White-Cone (NS)",
+    "shortLabel": "White-Cone (NS)",
+    "description": "Sealed-box 12 dB/oct roll-off below ~85 Hz with fast transient decay and realistic 1.5–3 kHz presence.",
+    "lowCutHz": 85,
+    "highCutHz": 17500,
+    "stereoWidth": 0.96,
+    "monoSum": false,
+    "dispersionAngleDeg": 52,
+    "makeupGainDb": 0.8,
+    "colorationBands": [
+      {
+        "id": "sp-ns-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1800,
+        "gainDb": 1.6,
+        "q": 1.3
+      },
+      {
+        "id": "sp-ns-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3200,
+        "gainDb": 0.8,
+        "q": 1.6
+      },
+      {
+        "id": "sp-ns-3",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1,
+        "q": 0.71
+      }
+    ]
+  },
+  {
+    "id": "midfields",
+    "name": "3-Way Console Midfields",
+    "shortLabel": "Midfields",
+    "description": "Full-range 3-way midfield monitors on decoupled stands with balanced low-end weight and punch.",
+    "lowCutHz": 32,
+    "highCutHz": 19500,
+    "stereoWidth": 1.05,
+    "monoSum": false,
+    "dispersionAngleDeg": 68,
+    "makeupGainDb": -0.2,
+    "colorationBands": [
+      {
+        "id": "sp-mf-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 95,
+        "gainDb": 0.6,
+        "q": 0.71
+      },
+      {
+        "id": "sp-mf-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 380,
+        "gainDb": -0.3,
+        "q": 2
+      },
+      {
+        "id": "sp-mf-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1800,
+        "gainDb": 0.4,
+        "q": 1.5
+      }
+    ]
+  },
+  {
+    "id": "flush-mains",
+    "name": "Flush-Mounted Soffit Mains",
+    "shortLabel": "Flush Mains",
+    "description": "Dual-15\" flush soffit mains delivering deep sub extension, kick impact, and large-stage imaging.",
+    "lowCutHz": 24,
+    "highCutHz": 19500,
+    "stereoWidth": 1.1,
+    "monoSum": false,
+    "dispersionAngleDeg": 76,
+    "makeupGainDb": -0.25,
+    "colorationBands": [
+      {
+        "id": "sp-mn-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 58,
+        "gainDb": 1.8,
+        "q": 0.65
+      },
+      {
+        "id": "sp-mn-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 210,
+        "gainDb": -0.5,
+        "q": 1.6
+      },
+      {
+        "id": "sp-mn-3",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -0.4,
+        "q": 0.7
+      }
+    ]
+  },
+  {
+    "id": "mono-cube",
+    "name": "Mono Midrange Mixcube",
+    "shortLabel": "Mono Cube",
+    "description": "Classic single-driver sealed 5\" reference cube (~110 Hz–9.2 kHz), summed to pure mono for vocal and snare balance.",
+    "lowCutHz": 110,
+    "highCutHz": 9200,
+    "stereoWidth": 0,
+    "monoSum": true,
+    "dispersionAngleDeg": 40,
+    "makeupGainDb": 4.2,
+    "colorationBands": [
+      {
+        "id": "sp-au-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1200,
+        "gainDb": 1.6,
+        "q": 1.1
+      },
+      {
+        "id": "sp-au-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2500,
+        "gainDb": 1,
+        "q": 1.4
+      },
+      {
+        "id": "sp-au-3",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 220,
+        "gainDb": -2.4,
+        "q": 0.71
+      },
+      {
+        "id": "sp-au-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 6800,
+        "gainDb": -2.6,
+        "q": 0.71
+      }
+    ]
+  }
+]

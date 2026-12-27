@@ -1,0 +1,4942 @@
+[
+  {
+    "id": "flat-bypass",
+    "brand": "Reference",
+    "model": "Flat / Uncorrected (Bypass EQ)",
+    "type": "open-back",
+    "impedanceOhms": 0,
+    "target": "Studio Flat",
+    "source": "Built-in",
+    "preampDb": 0,
+    "bands": []
+  },
+  {
+    "id": "sennheiser-hd-600",
+    "brand": "Sennheiser",
+    "model": "HD 600",
+    "type": "open-back",
+    "impedanceOhms": 300,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20600/Sennheiser%20HD%20600%20ParametricEQ.txt",
+    "preampDb": -6.3,
+    "bands": [
+      {
+        "id": "sennheiser-hd-600-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.5,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-600-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 125,
+        "gainDb": -2.7,
+        "q": 0.55
+      },
+      {
+        "id": "sennheiser-hd-600-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8445,
+        "gainDb": 3.3,
+        "q": 1.61
+      },
+      {
+        "id": "sennheiser-hd-600-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 522,
+        "gainDb": 0.7,
+        "q": 1.02
+      },
+      {
+        "id": "sennheiser-hd-600-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1298,
+        "gainDb": -1.2,
+        "q": 2.14
+      },
+      {
+        "id": "sennheiser-hd-600-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -3.1,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-600-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3158,
+        "gainDb": -1.8,
+        "q": 3.67
+      },
+      {
+        "id": "sennheiser-hd-600-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2166,
+        "gainDb": 0.9,
+        "q": 3.32
+      },
+      {
+        "id": "sennheiser-hd-600-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6639,
+        "gainDb": 2.2,
+        "q": 5.82
+      },
+      {
+        "id": "sennheiser-hd-600-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5433,
+        "gainDb": -1.2,
+        "q": 5.7
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-hd-650",
+    "brand": "Sennheiser",
+    "model": "HD 650",
+    "type": "open-back",
+    "impedanceOhms": 300,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20650/Sennheiser%20HD%20650%20ParametricEQ.txt",
+    "preampDb": -6.1,
+    "bands": [
+      {
+        "id": "sennheiser-hd-650-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.4,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-650-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8800,
+        "gainDb": 5.1,
+        "q": 1.42
+      },
+      {
+        "id": "sennheiser-hd-650-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 118,
+        "gainDb": -3.1,
+        "q": 0.5
+      },
+      {
+        "id": "sennheiser-hd-650-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 37,
+        "gainDb": 0.7,
+        "q": 3.96
+      },
+      {
+        "id": "sennheiser-hd-650-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3169,
+        "gainDb": -1.7,
+        "q": 3.89
+      },
+      {
+        "id": "sennheiser-hd-650-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -2.1,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-650-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1227,
+        "gainDb": -1.2,
+        "q": 2.53
+      },
+      {
+        "id": "sennheiser-hd-650-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2055,
+        "gainDb": 1.2,
+        "q": 3.23
+      },
+      {
+        "id": "sennheiser-hd-650-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 587,
+        "gainDb": 0.4,
+        "q": 1.19
+      },
+      {
+        "id": "sennheiser-hd-650-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5332,
+        "gainDb": -1.1,
+        "q": 5.75
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-hd-660s2",
+    "brand": "Sennheiser",
+    "model": "HD 660S2",
+    "type": "open-back",
+    "impedanceOhms": 300,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20660S2/Sennheiser%20HD%20660S2%20ParametricEQ.txt",
+    "preampDb": -6.4,
+    "bands": [
+      {
+        "id": "sennheiser-hd-660s2-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 7.6,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-660s2-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 98,
+        "gainDb": -3.5,
+        "q": 0.31
+      },
+      {
+        "id": "sennheiser-hd-660s2-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8089,
+        "gainDb": 4.7,
+        "q": 0.53
+      },
+      {
+        "id": "sennheiser-hd-660s2-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5567,
+        "gainDb": -6.6,
+        "q": 3.92
+      },
+      {
+        "id": "sennheiser-hd-660s2-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1206,
+        "gainDb": -2,
+        "q": 2.46
+      },
+      {
+        "id": "sennheiser-hd-660s2-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -3.8,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-660s2-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2218,
+        "gainDb": 1.1,
+        "q": 3.75
+      },
+      {
+        "id": "sennheiser-hd-660s2-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3206,
+        "gainDb": -1.2,
+        "q": 3.51
+      },
+      {
+        "id": "sennheiser-hd-660s2-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4367,
+        "gainDb": 1.3,
+        "q": 6
+      },
+      {
+        "id": "sennheiser-hd-660s2-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 115,
+        "gainDb": 0.1,
+        "q": 1.26
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-hd-560s",
+    "brand": "Sennheiser",
+    "model": "HD 560S",
+    "type": "open-back",
+    "impedanceOhms": 120,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20560S/Sennheiser%20HD%20560S%20ParametricEQ.txt",
+    "preampDb": -6.6,
+    "bands": [
+      {
+        "id": "sennheiser-hd-560s-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 9,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-560s-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8983,
+        "gainDb": 4.4,
+        "q": 2.63
+      },
+      {
+        "id": "sennheiser-hd-560s-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 54,
+        "gainDb": -5.4,
+        "q": 0.48
+      },
+      {
+        "id": "sennheiser-hd-560s-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1148,
+        "gainDb": -1.5,
+        "q": 2.38
+      },
+      {
+        "id": "sennheiser-hd-560s-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 491,
+        "gainDb": 0.6,
+        "q": 1.23
+      },
+      {
+        "id": "sennheiser-hd-560s-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -3.9,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-560s-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7451,
+        "gainDb": 2,
+        "q": 3.91
+      },
+      {
+        "id": "sennheiser-hd-560s-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4502,
+        "gainDb": -1.7,
+        "q": 6
+      },
+      {
+        "id": "sennheiser-hd-560s-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1937,
+        "gainDb": 0.9,
+        "q": 3.93
+      },
+      {
+        "id": "sennheiser-hd-560s-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5639,
+        "gainDb": -0.9,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-hd-800-s",
+    "brand": "Sennheiser",
+    "model": "HD 800 S",
+    "type": "open-back",
+    "impedanceOhms": 300,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20800%20S/Sennheiser%20HD%20800%20S%20ParametricEQ.txt",
+    "preampDb": -6.2,
+    "bands": [
+      {
+        "id": "sennheiser-hd-800-s-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.6,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-800-s-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 142,
+        "gainDb": -2.3,
+        "q": 0.3
+      },
+      {
+        "id": "sennheiser-hd-800-s-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1959,
+        "gainDb": 2.5,
+        "q": 0.88
+      },
+      {
+        "id": "sennheiser-hd-800-s-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5679,
+        "gainDb": -4.4,
+        "q": 4.36
+      },
+      {
+        "id": "sennheiser-hd-800-s-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 212,
+        "gainDb": -0.5,
+        "q": 2.36
+      },
+      {
+        "id": "sennheiser-hd-800-s-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -4.3,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-800-s-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1043,
+        "gainDb": -1,
+        "q": 2.89
+      },
+      {
+        "id": "sennheiser-hd-800-s-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1445,
+        "gainDb": 1,
+        "q": 3.43
+      },
+      {
+        "id": "sennheiser-hd-800-s-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2640,
+        "gainDb": -0.9,
+        "q": 4.01
+      },
+      {
+        "id": "sennheiser-hd-800-s-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3421,
+        "gainDb": 1.3,
+        "q": 5.47
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-hd-800",
+    "brand": "Sennheiser",
+    "model": "HD 800",
+    "type": "open-back",
+    "impedanceOhms": 300,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20800/Sennheiser%20HD%20800%20ParametricEQ.txt",
+    "preampDb": -6.1,
+    "bands": [
+      {
+        "id": "sennheiser-hd-800-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.4,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-800-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1928,
+        "gainDb": 3.5,
+        "q": 1.28
+      },
+      {
+        "id": "sennheiser-hd-800-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 176,
+        "gainDb": -2,
+        "q": 0.58
+      },
+      {
+        "id": "sennheiser-hd-800-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5764,
+        "gainDb": -7.8,
+        "q": 3.59
+      },
+      {
+        "id": "sennheiser-hd-800-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 22,
+        "gainDb": -0.4,
+        "q": 4.35
+      },
+      {
+        "id": "sennheiser-hd-800-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -4.2,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-800-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3534,
+        "gainDb": 1.4,
+        "q": 5.71
+      },
+      {
+        "id": "sennheiser-hd-800-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3643,
+        "gainDb": -0.3,
+        "q": 4.55
+      },
+      {
+        "id": "sennheiser-hd-800-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6708,
+        "gainDb": 1.2,
+        "q": 6
+      },
+      {
+        "id": "sennheiser-hd-800-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1026,
+        "gainDb": -0.2,
+        "q": 2.62
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-hd-820",
+    "brand": "Sennheiser",
+    "model": "HD 820",
+    "type": "closed-back",
+    "impedanceOhms": 300,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20820/Sennheiser%20HD%20820%20ParametricEQ.txt",
+    "preampDb": -6.2,
+    "bands": [
+      {
+        "id": "sennheiser-hd-820-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -2.9,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-820-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 147,
+        "gainDb": -8.6,
+        "q": 1.79
+      },
+      {
+        "id": "sennheiser-hd-820-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 294,
+        "gainDb": 7.6,
+        "q": 2.24
+      },
+      {
+        "id": "sennheiser-hd-820-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5732,
+        "gainDb": 1.8,
+        "q": 0.18
+      },
+      {
+        "id": "sennheiser-hd-820-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 965,
+        "gainDb": -3.9,
+        "q": 1.74
+      },
+      {
+        "id": "sennheiser-hd-820-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.1,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-820-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 74,
+        "gainDb": 6.7,
+        "q": 2.74
+      },
+      {
+        "id": "sennheiser-hd-820-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 69,
+        "gainDb": -2.8,
+        "q": 0.8
+      },
+      {
+        "id": "sennheiser-hd-820-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3823,
+        "gainDb": 3.6,
+        "q": 5.33
+      },
+      {
+        "id": "sennheiser-hd-820-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5091,
+        "gainDb": -4,
+        "q": 5.68
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-hd-599",
+    "brand": "Sennheiser",
+    "model": "HD 599",
+    "type": "open-back",
+    "impedanceOhms": 50,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20599/Sennheiser%20HD%20599%20ParametricEQ.txt",
+    "preampDb": -6.2,
+    "bands": [
+      {
+        "id": "sennheiser-hd-599-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.1,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-599-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 152,
+        "gainDb": -4.3,
+        "q": 0.59
+      },
+      {
+        "id": "sennheiser-hd-599-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1751,
+        "gainDb": 4.4,
+        "q": 1.45
+      },
+      {
+        "id": "sennheiser-hd-599-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4485,
+        "gainDb": -1.9,
+        "q": 2.72
+      },
+      {
+        "id": "sennheiser-hd-599-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 40,
+        "gainDb": 1,
+        "q": 3.06
+      },
+      {
+        "id": "sennheiser-hd-599-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -0.7,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-599-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 9629,
+        "gainDb": 6,
+        "q": 1.71
+      },
+      {
+        "id": "sennheiser-hd-599-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5771,
+        "gainDb": -2.8,
+        "q": 5.56
+      },
+      {
+        "id": "sennheiser-hd-599-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3175,
+        "gainDb": -2,
+        "q": 4.7
+      },
+      {
+        "id": "sennheiser-hd-599-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3690,
+        "gainDb": 0.7,
+        "q": 4.38
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-hd-280-pro",
+    "brand": "Sennheiser",
+    "model": "HD 280 Pro",
+    "type": "closed-back",
+    "impedanceOhms": 64,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%20280%20Pro/Sennheiser%20HD%20280%20Pro%20ParametricEQ.txt",
+    "preampDb": -5.8,
+    "bands": [
+      {
+        "id": "sennheiser-hd-280-pro-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -4.2,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 475,
+        "gainDb": -2.1,
+        "q": 0.42
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3946,
+        "gainDb": 5.9,
+        "q": 1.82
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 77,
+        "gainDb": 4.7,
+        "q": 2.17
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 41,
+        "gainDb": -3,
+        "q": 1.35
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 3,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 126,
+        "gainDb": -3.7,
+        "q": 3.71
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 178,
+        "gainDb": 2.3,
+        "q": 3.81
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 101,
+        "gainDb": 2.7,
+        "q": 6
+      },
+      {
+        "id": "sennheiser-hd-280-pro-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7834,
+        "gainDb": 1.1,
+        "q": 3.95
+      }
+    ]
+  },
+  {
+    "id": "drop-sennheiser-hd-6xx",
+    "brand": "Drop + Sennheiser",
+    "model": "HD 6XX",
+    "type": "open-back",
+    "impedanceOhms": 300,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%206XX/Sennheiser%20HD%206XX%20ParametricEQ.txt",
+    "preampDb": -6.1,
+    "bands": [
+      {
+        "id": "drop-sennheiser-hd-6xx-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.4,
+        "q": 0.7
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8800,
+        "gainDb": 5.1,
+        "q": 1.42
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 118,
+        "gainDb": -3.1,
+        "q": 0.5
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 37,
+        "gainDb": 0.7,
+        "q": 3.96
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3169,
+        "gainDb": -1.7,
+        "q": 3.89
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -2.1,
+        "q": 0.7
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1227,
+        "gainDb": -1.2,
+        "q": 2.53
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2055,
+        "gainDb": 1.2,
+        "q": 3.23
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 587,
+        "gainDb": 0.4,
+        "q": 1.19
+      },
+      {
+        "id": "drop-sennheiser-hd-6xx-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5332,
+        "gainDb": -1.1,
+        "q": 5.75
+      }
+    ]
+  },
+  {
+    "id": "drop-sennheiser-hd-58x-jubilee",
+    "brand": "Drop + Sennheiser",
+    "model": "HD 58X Jubilee",
+    "type": "open-back",
+    "impedanceOhms": 150,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sennheiser%20HD%2058X/Sennheiser%20HD%2058X%20ParametricEQ.txt",
+    "preampDb": -6.5,
+    "bands": [
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 7.7,
+        "q": 0.7
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 9076,
+        "gainDb": 5.1,
+        "q": 1.64
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 87,
+        "gainDb": -4.1,
+        "q": 0.38
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1248,
+        "gainDb": -1.6,
+        "q": 1.99
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2196,
+        "gainDb": 1.9,
+        "q": 2.69
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.3,
+        "q": 0.7
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5351,
+        "gainDb": -3.6,
+        "q": 5.79
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4274,
+        "gainDb": 3,
+        "q": 6
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6663,
+        "gainDb": 3.2,
+        "q": 5.91
+      },
+      {
+        "id": "drop-sennheiser-hd-58x-jubilee-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5761,
+        "gainDb": -1.3,
+        "q": 4.4
+      }
+    ]
+  },
+  {
+    "id": "beyerdynamic-dt-700-pro-x",
+    "brand": "Beyerdynamic",
+    "model": "DT 700 Pro X",
+    "type": "closed-back",
+    "impedanceOhms": 48,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Beyerdynamic%20DT%20700%20Pro%20X/Beyerdynamic%20DT%20700%20Pro%20X%20ParametricEQ.txt",
+    "preampDb": -4.6,
+    "bands": [
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 1,
+        "q": 0.7
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 131,
+        "gainDb": -4.1,
+        "q": 1.24
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2692,
+        "gainDb": -2.6,
+        "q": 0.37
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 265,
+        "gainDb": 4.2,
+        "q": 1.71
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3557,
+        "gainDb": 6.8,
+        "q": 2.7
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -0.2,
+        "q": 0.7
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5709,
+        "gainDb": -2,
+        "q": 3.38
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 62,
+        "gainDb": 1.5,
+        "q": 3.47
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 88,
+        "gainDb": -0.8,
+        "q": 3.25
+      },
+      {
+        "id": "beyerdynamic-dt-700-pro-x-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4028,
+        "gainDb": 1.4,
+        "q": 5.91
+      }
+    ]
+  },
+  {
+    "id": "beyerdynamic-dt-900-pro-x",
+    "brand": "Beyerdynamic",
+    "model": "DT 900 Pro X",
+    "type": "open-back",
+    "impedanceOhms": 48,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Beyerdynamic%20DT%20900%20Pro%20X/Beyerdynamic%20DT%20900%20Pro%20X%20ParametricEQ.txt",
+    "preampDb": -4.5,
+    "bands": [
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 5.7,
+        "q": 0.7
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 94,
+        "gainDb": -2.3,
+        "q": 0.22
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6103,
+        "gainDb": -5.3,
+        "q": 1.81
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4103,
+        "gainDb": 3.8,
+        "q": 4.69
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6339,
+        "gainDb": 1.5,
+        "q": 0.18
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.2,
+        "q": 0.7
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2503,
+        "gainDb": -0.8,
+        "q": 3.03
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 59,
+        "gainDb": -0.3,
+        "q": 1.39
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 82,
+        "gainDb": 0.7,
+        "q": 3.97
+      },
+      {
+        "id": "beyerdynamic-dt-900-pro-x-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2966,
+        "gainDb": 1,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "audio-technica-ath-m50x",
+    "brand": "Audio-Technica",
+    "model": "ATH-M50x",
+    "type": "closed-back",
+    "impedanceOhms": 38,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Audio-Technica%20ATH-M50x/Audio-Technica%20ATH-M50x%20ParametricEQ.txt",
+    "preampDb": -3.1,
+    "bands": [
+      {
+        "id": "audio-technica-ath-m50x-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 0.6,
+        "q": 0.7
+      },
+      {
+        "id": "audio-technica-ath-m50x-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 156,
+        "gainDb": -5.2,
+        "q": 0.73
+      },
+      {
+        "id": "audio-technica-ath-m50x-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 326,
+        "gainDb": 5.3,
+        "q": 1.59
+      },
+      {
+        "id": "audio-technica-ath-m50x-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7077,
+        "gainDb": 2.8,
+        "q": 2.22
+      },
+      {
+        "id": "audio-technica-ath-m50x-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3483,
+        "gainDb": 2.1,
+        "q": 5.82
+      },
+      {
+        "id": "audio-technica-ath-m50x-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -4.1,
+        "q": 0.7
+      },
+      {
+        "id": "audio-technica-ath-m50x-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 45,
+        "gainDb": -1.1,
+        "q": 1.9
+      },
+      {
+        "id": "audio-technica-ath-m50x-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 66,
+        "gainDb": 1.4,
+        "q": 3.59
+      },
+      {
+        "id": "audio-technica-ath-m50x-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 787,
+        "gainDb": -0.5,
+        "q": 1.79
+      },
+      {
+        "id": "audio-technica-ath-m50x-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1640,
+        "gainDb": 0.9,
+        "q": 3.41
+      }
+    ]
+  },
+  {
+    "id": "audio-technica-ath-m40x",
+    "brand": "Audio-Technica",
+    "model": "ATH-M40x",
+    "type": "closed-back",
+    "impedanceOhms": 35,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Audio-Technica%20ATH-M40x/Audio-Technica%20ATH-M40x%20ParametricEQ.txt",
+    "preampDb": -5.6,
+    "bands": [
+      {
+        "id": "audio-technica-ath-m40x-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 17.6,
+        "q": 0.7
+      },
+      {
+        "id": "audio-technica-ath-m40x-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 48,
+        "gainDb": -16.9,
+        "q": 0.29
+      },
+      {
+        "id": "audio-technica-ath-m40x-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 348,
+        "gainDb": 6,
+        "q": 0.87
+      },
+      {
+        "id": "audio-technica-ath-m40x-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5150,
+        "gainDb": 3.3,
+        "q": 4.1
+      },
+      {
+        "id": "audio-technica-ath-m40x-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2979,
+        "gainDb": 1.8,
+        "q": 1.99
+      },
+      {
+        "id": "audio-technica-ath-m40x-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -6.9,
+        "q": 0.7
+      },
+      {
+        "id": "audio-technica-ath-m40x-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1378,
+        "gainDb": -1.4,
+        "q": 2.13
+      },
+      {
+        "id": "audio-technica-ath-m40x-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 796,
+        "gainDb": 0.6,
+        "q": 1.67
+      },
+      {
+        "id": "audio-technica-ath-m40x-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6306,
+        "gainDb": 1.6,
+        "q": 5.1
+      },
+      {
+        "id": "audio-technica-ath-m40x-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2225,
+        "gainDb": 0.8,
+        "q": 3.7
+      }
+    ]
+  },
+  {
+    "id": "audio-technica-ath-m70x",
+    "brand": "Audio-Technica",
+    "model": "ATH-M70x",
+    "type": "closed-back",
+    "impedanceOhms": 35,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Audio-Technica%20ATH-M70x/Audio-Technica%20ATH-M70x%20ParametricEQ.txt",
+    "preampDb": -3.6,
+    "bands": [
+      {
+        "id": "audio-technica-ath-m70x-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 3.6,
+        "q": 0.7
+      },
+      {
+        "id": "audio-technica-ath-m70x-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 681,
+        "gainDb": 3.6,
+        "q": 2.12
+      },
+      {
+        "id": "audio-technica-ath-m70x-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4327,
+        "gainDb": -3,
+        "q": 2.54
+      },
+      {
+        "id": "audio-technica-ath-m70x-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 110,
+        "gainDb": -2.1,
+        "q": 0.82
+      },
+      {
+        "id": "audio-technica-ath-m70x-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 69,
+        "gainDb": 1.3,
+        "q": 1.64
+      },
+      {
+        "id": "audio-technica-ath-m70x-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -0.4,
+        "q": 0.7
+      },
+      {
+        "id": "audio-technica-ath-m70x-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6406,
+        "gainDb": 2,
+        "q": 4.92
+      },
+      {
+        "id": "audio-technica-ath-m70x-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3133,
+        "gainDb": -0.9,
+        "q": 5.06
+      },
+      {
+        "id": "audio-technica-ath-m70x-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2230,
+        "gainDb": -0.9,
+        "q": 3.09
+      },
+      {
+        "id": "audio-technica-ath-m70x-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1352,
+        "gainDb": 0.4,
+        "q": 2.01
+      }
+    ]
+  },
+  {
+    "id": "audio-technica-ath-r70x",
+    "brand": "Audio-Technica",
+    "model": "ATH-R70x",
+    "type": "open-back",
+    "impedanceOhms": 470,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Audio-Technica%20ATH-R70x/Audio-Technica%20ATH-R70x%20ParametricEQ.txt",
+    "preampDb": -6.6,
+    "bands": [
+      {
+        "id": "audio-technica-ath-r70x-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 7.5,
+        "q": 0.7
+      },
+      {
+        "id": "audio-technica-ath-r70x-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4308,
+        "gainDb": 4.8,
+        "q": 0.51
+      },
+      {
+        "id": "audio-technica-ath-r70x-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 93,
+        "gainDb": -4.4,
+        "q": 0.43
+      },
+      {
+        "id": "audio-technica-ath-r70x-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3519,
+        "gainDb": -3.2,
+        "q": 4.05
+      },
+      {
+        "id": "audio-technica-ath-r70x-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2149,
+        "gainDb": -3.1,
+        "q": 0.96
+      },
+      {
+        "id": "audio-technica-ath-r70x-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.5,
+        "q": 0.7
+      },
+      {
+        "id": "audio-technica-ath-r70x-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4518,
+        "gainDb": 1.3,
+        "q": 6
+      },
+      {
+        "id": "audio-technica-ath-r70x-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 58,
+        "gainDb": -0.6,
+        "q": 2.31
+      },
+      {
+        "id": "audio-technica-ath-r70x-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 34,
+        "gainDb": 0.7,
+        "q": 3.6
+      },
+      {
+        "id": "audio-technica-ath-r70x-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 106,
+        "gainDb": 0.3,
+        "q": 1.84
+      }
+    ]
+  },
+  {
+    "id": "akg-k701",
+    "brand": "AKG",
+    "model": "K701",
+    "type": "open-back",
+    "impedanceOhms": 62,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/AKG%20K701/AKG%20K701%20ParametricEQ.txt",
+    "preampDb": -6.1,
+    "bands": [
+      {
+        "id": "akg-k701-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 7.5,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k701-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 131,
+        "gainDb": -4.1,
+        "q": 0.21
+      },
+      {
+        "id": "akg-k701-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 937,
+        "gainDb": 3.7,
+        "q": 0.65
+      },
+      {
+        "id": "akg-k701-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2378,
+        "gainDb": -3.3,
+        "q": 2.56
+      },
+      {
+        "id": "akg-k701-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3536,
+        "gainDb": 3.6,
+        "q": 3.04
+      },
+      {
+        "id": "akg-k701-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -0.6,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k701-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5837,
+        "gainDb": -2.9,
+        "q": 5.42
+      },
+      {
+        "id": "akg-k701-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 55,
+        "gainDb": -0.9,
+        "q": 1.9
+      },
+      {
+        "id": "akg-k701-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 116,
+        "gainDb": 1.2,
+        "q": 3.55
+      },
+      {
+        "id": "akg-k701-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 27,
+        "gainDb": 0.7,
+        "q": 3.27
+      }
+    ]
+  },
+  {
+    "id": "akg-k702",
+    "brand": "AKG",
+    "model": "K702",
+    "type": "open-back",
+    "impedanceOhms": 62,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/AKG%20K702/AKG%20K702%20ParametricEQ.txt",
+    "preampDb": -6.1,
+    "bands": [
+      {
+        "id": "akg-k702-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 7.1,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k702-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 119,
+        "gainDb": -2.7,
+        "q": 0.23
+      },
+      {
+        "id": "akg-k702-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 9459,
+        "gainDb": 3.2,
+        "q": 3.19
+      },
+      {
+        "id": "akg-k702-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 730,
+        "gainDb": 3.2,
+        "q": 1.22
+      },
+      {
+        "id": "akg-k702-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2241,
+        "gainDb": -3.5,
+        "q": 3.8
+      },
+      {
+        "id": "akg-k702-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.7,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k702-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3721,
+        "gainDb": 3.4,
+        "q": 2.02
+      },
+      {
+        "id": "akg-k702-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5483,
+        "gainDb": -4.7,
+        "q": 4.79
+      },
+      {
+        "id": "akg-k702-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2633,
+        "gainDb": -2,
+        "q": 5.29
+      },
+      {
+        "id": "akg-k702-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 56,
+        "gainDb": -0.6,
+        "q": 2.62
+      }
+    ]
+  },
+  {
+    "id": "akg-k371",
+    "brand": "AKG",
+    "model": "K371",
+    "type": "closed-back",
+    "impedanceOhms": 32,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/AKG%20K371/AKG%20K371%20ParametricEQ.txt",
+    "preampDb": -5.6,
+    "bands": [
+      {
+        "id": "akg-k371-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -2.7,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k371-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 182,
+        "gainDb": -2.3,
+        "q": 1.23
+      },
+      {
+        "id": "akg-k371-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4038,
+        "gainDb": 5,
+        "q": 3.6
+      },
+      {
+        "id": "akg-k371-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 67,
+        "gainDb": 3.1,
+        "q": 1.41
+      },
+      {
+        "id": "akg-k371-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1066,
+        "gainDb": -0.8,
+        "q": 2.57
+      },
+      {
+        "id": "akg-k371-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 2.4,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k371-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5564,
+        "gainDb": -1.6,
+        "q": 3.89
+      },
+      {
+        "id": "akg-k371-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4232,
+        "gainDb": 0.9,
+        "q": 5.03
+      },
+      {
+        "id": "akg-k371-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 524,
+        "gainDb": 0.3,
+        "q": 1.66
+      },
+      {
+        "id": "akg-k371-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2048,
+        "gainDb": 0.5,
+        "q": 4.67
+      }
+    ]
+  },
+  {
+    "id": "akg-k361",
+    "brand": "AKG",
+    "model": "K361",
+    "type": "closed-back",
+    "impedanceOhms": 32,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/AKG%20K361/AKG%20K361%20ParametricEQ.txt",
+    "preampDb": -5.8,
+    "bands": [
+      {
+        "id": "akg-k361-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -2.3,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k361-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 149,
+        "gainDb": -3.3,
+        "q": 1.47
+      },
+      {
+        "id": "akg-k361-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4019,
+        "gainDb": 5.9,
+        "q": 2.87
+      },
+      {
+        "id": "akg-k361-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 75,
+        "gainDb": 1.3,
+        "q": 2.02
+      },
+      {
+        "id": "akg-k361-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 42,
+        "gainDb": -1.4,
+        "q": 1.64
+      },
+      {
+        "id": "akg-k361-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.2,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k361-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2560,
+        "gainDb": -1,
+        "q": 2.54
+      },
+      {
+        "id": "akg-k361-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 378,
+        "gainDb": 0.7,
+        "q": 1.79
+      },
+      {
+        "id": "akg-k361-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7330,
+        "gainDb": 2.4,
+        "q": 5.94
+      },
+      {
+        "id": "akg-k361-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1338,
+        "gainDb": -1,
+        "q": 2.72
+      }
+    ]
+  },
+  {
+    "id": "akg-k240-studio",
+    "brand": "AKG",
+    "model": "K240 Studio",
+    "type": "open-back",
+    "impedanceOhms": 55,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/AKG%20K240%20Studio/AKG%20K240%20Studio%20ParametricEQ.txt",
+    "preampDb": -6.2,
+    "bands": [
+      {
+        "id": "akg-k240-studio-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.3,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k240-studio-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 204,
+        "gainDb": -3.2,
+        "q": 0.33
+      },
+      {
+        "id": "akg-k240-studio-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4207,
+        "gainDb": 5.2,
+        "q": 3.07
+      },
+      {
+        "id": "akg-k240-studio-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1585,
+        "gainDb": 5.4,
+        "q": 3.15
+      },
+      {
+        "id": "akg-k240-studio-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 75,
+        "gainDb": 2.9,
+        "q": 1.48
+      },
+      {
+        "id": "akg-k240-studio-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 1.8,
+        "q": 0.7
+      },
+      {
+        "id": "akg-k240-studio-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6459,
+        "gainDb": -2.3,
+        "q": 2.56
+      },
+      {
+        "id": "akg-k240-studio-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5428,
+        "gainDb": 2.7,
+        "q": 3.81
+      },
+      {
+        "id": "akg-k240-studio-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2689,
+        "gainDb": -1.7,
+        "q": 4.63
+      },
+      {
+        "id": "akg-k240-studio-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 9322,
+        "gainDb": -2,
+        "q": 2.55
+      }
+    ]
+  },
+  {
+    "id": "sony-mdr-7506",
+    "brand": "Sony",
+    "model": "MDR-7506",
+    "type": "closed-back",
+    "impedanceOhms": 63,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sony%20MDR-7506/Sony%20MDR-7506%20ParametricEQ.txt",
+    "preampDb": -5.8,
+    "bands": [
+      {
+        "id": "sony-mdr-7506-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 10.3,
+        "q": 0.7
+      },
+      {
+        "id": "sony-mdr-7506-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5435,
+        "gainDb": -3.8,
+        "q": 0.9
+      },
+      {
+        "id": "sony-mdr-7506-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 847,
+        "gainDb": 1.9,
+        "q": 0.7
+      },
+      {
+        "id": "sony-mdr-7506-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 230,
+        "gainDb": 3.7,
+        "q": 2.08
+      },
+      {
+        "id": "sony-mdr-7506-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 48,
+        "gainDb": -9.5,
+        "q": 0.52
+      },
+      {
+        "id": "sony-mdr-7506-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 3.8,
+        "q": 0.7
+      },
+      {
+        "id": "sony-mdr-7506-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7530,
+        "gainDb": -1.4,
+        "q": 3.26
+      },
+      {
+        "id": "sony-mdr-7506-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2916,
+        "gainDb": -1.9,
+        "q": 5.57
+      },
+      {
+        "id": "sony-mdr-7506-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3748,
+        "gainDb": 2.6,
+        "q": 5.91
+      },
+      {
+        "id": "sony-mdr-7506-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4456,
+        "gainDb": -1.6,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "sony-mdr-cd900st",
+    "brand": "Sony",
+    "model": "MDR-CD900ST",
+    "type": "closed-back",
+    "impedanceOhms": 63,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sony%20MDR-CD900ST/Sony%20MDR-CD900ST%20ParametricEQ.txt",
+    "preampDb": -6.6,
+    "bands": [
+      {
+        "id": "sony-mdr-cd900st-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 7,
+        "q": 0.7
+      },
+      {
+        "id": "sony-mdr-cd900st-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 78,
+        "gainDb": -3.6,
+        "q": 0.76
+      },
+      {
+        "id": "sony-mdr-cd900st-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1982,
+        "gainDb": 6.7,
+        "q": 1.54
+      },
+      {
+        "id": "sony-mdr-cd900st-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 866,
+        "gainDb": -2.9,
+        "q": 0.18
+      },
+      {
+        "id": "sony-mdr-cd900st-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6984,
+        "gainDb": 5.3,
+        "q": 1.05
+      },
+      {
+        "id": "sony-mdr-cd900st-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 5.4,
+        "q": 0.7
+      },
+      {
+        "id": "sony-mdr-cd900st-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3934,
+        "gainDb": -1.1,
+        "q": 2.86
+      },
+      {
+        "id": "sony-mdr-cd900st-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7718,
+        "gainDb": -2.8,
+        "q": 3.68
+      },
+      {
+        "id": "sony-mdr-cd900st-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5807,
+        "gainDb": 1.6,
+        "q": 4.16
+      },
+      {
+        "id": "sony-mdr-cd900st-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 188,
+        "gainDb": -0.6,
+        "q": 2.64
+      }
+    ]
+  },
+  {
+    "id": "sony-wh-1000xm4",
+    "brand": "Sony",
+    "model": "WH-1000XM4",
+    "type": "closed-back",
+    "impedanceOhms": 47,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sony%20WH-1000XM4/Sony%20WH-1000XM4%20ParametricEQ.txt",
+    "preampDb": -6.1,
+    "bands": [
+      {
+        "id": "sony-wh-1000xm4-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -4.2,
+        "q": 0.7
+      },
+      {
+        "id": "sony-wh-1000xm4-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 143,
+        "gainDb": -5.2,
+        "q": 1.1
+      },
+      {
+        "id": "sony-wh-1000xm4-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2289,
+        "gainDb": 6.1,
+        "q": 1.57
+      },
+      {
+        "id": "sony-wh-1000xm4-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 56,
+        "gainDb": 1.2,
+        "q": 1.19
+      },
+      {
+        "id": "sony-wh-1000xm4-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5144,
+        "gainDb": -3.2,
+        "q": 6
+      },
+      {
+        "id": "sony-wh-1000xm4-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1,
+        "q": 0.7
+      },
+      {
+        "id": "sony-wh-1000xm4-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 407,
+        "gainDb": 1.7,
+        "q": 3.14
+      },
+      {
+        "id": "sony-wh-1000xm4-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6715,
+        "gainDb": 3,
+        "q": 5.99
+      },
+      {
+        "id": "sony-wh-1000xm4-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1007,
+        "gainDb": 1,
+        "q": 3.41
+      },
+      {
+        "id": "sony-wh-1000xm4-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 576,
+        "gainDb": -1.2,
+        "q": 3.55
+      }
+    ]
+  },
+  {
+    "id": "sony-wh-1000xm5",
+    "brand": "Sony",
+    "model": "WH-1000XM5",
+    "type": "closed-back",
+    "impedanceOhms": 48,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Sony%20WH-1000XM5/Sony%20WH-1000XM5%20ParametricEQ.txt",
+    "preampDb": -6.2,
+    "bands": [
+      {
+        "id": "sony-wh-1000xm5-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -3.2,
+        "q": 0.7
+      },
+      {
+        "id": "sony-wh-1000xm5-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2448,
+        "gainDb": 6.9,
+        "q": 2.46
+      },
+      {
+        "id": "sony-wh-1000xm5-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 173,
+        "gainDb": -5.6,
+        "q": 0.96
+      },
+      {
+        "id": "sony-wh-1000xm5-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3028,
+        "gainDb": -5.4,
+        "q": 2.03
+      },
+      {
+        "id": "sony-wh-1000xm5-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1327,
+        "gainDb": 3.3,
+        "q": 0.58
+      },
+      {
+        "id": "sony-wh-1000xm5-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 4.9,
+        "q": 0.7
+      },
+      {
+        "id": "sony-wh-1000xm5-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6110,
+        "gainDb": -2.3,
+        "q": 5.81
+      },
+      {
+        "id": "sony-wh-1000xm5-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 875,
+        "gainDb": -1.2,
+        "q": 4.07
+      },
+      {
+        "id": "sony-wh-1000xm5-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1197,
+        "gainDb": 1,
+        "q": 3.28
+      },
+      {
+        "id": "sony-wh-1000xm5-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 63,
+        "gainDb": 0.4,
+        "q": 2.13
+      }
+    ]
+  },
+  {
+    "id": "focal-clear",
+    "brand": "Focal",
+    "model": "Clear",
+    "type": "open-back",
+    "impedanceOhms": 55,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Focal%20Clear/Focal%20Clear%20ParametricEQ.txt",
+    "preampDb": -5.8,
+    "bands": [
+      {
+        "id": "focal-clear-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 7.3,
+        "q": 0.7
+      },
+      {
+        "id": "focal-clear-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8789,
+        "gainDb": 4.5,
+        "q": 1.48
+      },
+      {
+        "id": "focal-clear-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1236,
+        "gainDb": -3.8,
+        "q": 2.26
+      },
+      {
+        "id": "focal-clear-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 73,
+        "gainDb": -3.6,
+        "q": 0.36
+      },
+      {
+        "id": "focal-clear-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4557,
+        "gainDb": 3.8,
+        "q": 4.14
+      },
+      {
+        "id": "focal-clear-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.6,
+        "q": 0.7
+      },
+      {
+        "id": "focal-clear-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2219,
+        "gainDb": 2,
+        "q": 3.33
+      },
+      {
+        "id": "focal-clear-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3136,
+        "gainDb": -1.1,
+        "q": 3.33
+      },
+      {
+        "id": "focal-clear-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1563,
+        "gainDb": -0.9,
+        "q": 4.71
+      },
+      {
+        "id": "focal-clear-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5934,
+        "gainDb": -0.8,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "focal-clear-mg",
+    "brand": "Focal",
+    "model": "Clear Mg",
+    "type": "open-back",
+    "impedanceOhms": 55,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Focal%20Clear%20Mg/Focal%20Clear%20Mg%20ParametricEQ.txt",
+    "preampDb": -6.8,
+    "bands": [
+      {
+        "id": "focal-clear-mg-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 5.9,
+        "q": 0.7
+      },
+      {
+        "id": "focal-clear-mg-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8641,
+        "gainDb": 6.3,
+        "q": 1.17
+      },
+      {
+        "id": "focal-clear-mg-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1198,
+        "gainDb": -4,
+        "q": 1.73
+      },
+      {
+        "id": "focal-clear-mg-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 94,
+        "gainDb": -4.2,
+        "q": 0.3
+      },
+      {
+        "id": "focal-clear-mg-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4530,
+        "gainDb": 5.5,
+        "q": 3.15
+      },
+      {
+        "id": "focal-clear-mg-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -3.4,
+        "q": 0.7
+      },
+      {
+        "id": "focal-clear-mg-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2223,
+        "gainDb": 1.7,
+        "q": 4.29
+      },
+      {
+        "id": "focal-clear-mg-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3196,
+        "gainDb": -1.7,
+        "q": 3.02
+      },
+      {
+        "id": "focal-clear-mg-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7343,
+        "gainDb": 1.5,
+        "q": 5.95
+      },
+      {
+        "id": "focal-clear-mg-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3986,
+        "gainDb": 1.4,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "focal-utopia",
+    "brand": "Focal",
+    "model": "Utopia",
+    "type": "open-back",
+    "impedanceOhms": 80,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Focal%20Utopia/Focal%20Utopia%20ParametricEQ.txt",
+    "preampDb": -6.4,
+    "bands": [
+      {
+        "id": "focal-utopia-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 8.5,
+        "q": 0.7
+      },
+      {
+        "id": "focal-utopia-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8972,
+        "gainDb": 5.4,
+        "q": 1.61
+      },
+      {
+        "id": "focal-utopia-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 68,
+        "gainDb": -5,
+        "q": 0.37
+      },
+      {
+        "id": "focal-utopia-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1245,
+        "gainDb": -2.9,
+        "q": 2.09
+      },
+      {
+        "id": "focal-utopia-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1946,
+        "gainDb": 3.4,
+        "q": 3.68
+      },
+      {
+        "id": "focal-utopia-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -2,
+        "q": 0.7
+      },
+      {
+        "id": "focal-utopia-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5903,
+        "gainDb": -3.1,
+        "q": 6
+      },
+      {
+        "id": "focal-utopia-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6765,
+        "gainDb": 2.6,
+        "q": 5.89
+      },
+      {
+        "id": "focal-utopia-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2714,
+        "gainDb": -1.7,
+        "q": 5.9
+      },
+      {
+        "id": "focal-utopia-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3557,
+        "gainDb": 1.9,
+        "q": 5.99
+      }
+    ]
+  },
+  {
+    "id": "focal-elegia",
+    "brand": "Focal",
+    "model": "Elegia",
+    "type": "closed-back",
+    "impedanceOhms": 35,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Focal%20Elegia/Focal%20Elegia%20ParametricEQ.txt",
+    "preampDb": -6.2,
+    "bands": [
+      {
+        "id": "focal-elegia-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 2.6,
+        "q": 0.7
+      },
+      {
+        "id": "focal-elegia-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1159,
+        "gainDb": -2.1,
+        "q": 1
+      },
+      {
+        "id": "focal-elegia-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 9158,
+        "gainDb": 4.8,
+        "q": 2.01
+      },
+      {
+        "id": "focal-elegia-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3780,
+        "gainDb": 6.4,
+        "q": 2.26
+      },
+      {
+        "id": "focal-elegia-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 267,
+        "gainDb": -1.8,
+        "q": 0.21
+      },
+      {
+        "id": "focal-elegia-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1,
+        "q": 0.7
+      },
+      {
+        "id": "focal-elegia-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 156,
+        "gainDb": 1.5,
+        "q": 2.73
+      },
+      {
+        "id": "focal-elegia-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 89,
+        "gainDb": -1.1,
+        "q": 2.36
+      },
+      {
+        "id": "focal-elegia-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2218,
+        "gainDb": 2,
+        "q": 5.8
+      },
+      {
+        "id": "focal-elegia-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5547,
+        "gainDb": -2.4,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "audeze-lcd-2-classic",
+    "brand": "Audeze",
+    "model": "LCD-2 Classic",
+    "type": "open-back",
+    "impedanceOhms": 70,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Audeze%20LCD-2%20Classic/Audeze%20LCD-2%20Classic%20ParametricEQ.txt",
+    "preampDb": -6.1,
+    "bands": [
+      {
+        "id": "audeze-lcd-2-classic-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.1,
+        "q": 0.7
+      },
+      {
+        "id": "audeze-lcd-2-classic-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1055,
+        "gainDb": -7.1,
+        "q": 0.85
+      },
+      {
+        "id": "audeze-lcd-2-classic-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4512,
+        "gainDb": 4.5,
+        "q": 0.18
+      },
+      {
+        "id": "audeze-lcd-2-classic-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 131,
+        "gainDb": -3.1,
+        "q": 0.24
+      },
+      {
+        "id": "audeze-lcd-2-classic-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1578,
+        "gainDb": 2.1,
+        "q": 1.67
+      },
+      {
+        "id": "audeze-lcd-2-classic-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -2.9,
+        "q": 0.7
+      },
+      {
+        "id": "audeze-lcd-2-classic-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3915,
+        "gainDb": 2.4,
+        "q": 3.67
+      },
+      {
+        "id": "audeze-lcd-2-classic-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5838,
+        "gainDb": -4.3,
+        "q": 6
+      },
+      {
+        "id": "audeze-lcd-2-classic-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2899,
+        "gainDb": -1.2,
+        "q": 3.18
+      },
+      {
+        "id": "audeze-lcd-2-classic-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4931,
+        "gainDb": 1.2,
+        "q": 3.53
+      }
+    ]
+  },
+  {
+    "id": "audeze-lcd-5",
+    "brand": "Audeze",
+    "model": "LCD-5",
+    "type": "open-back",
+    "impedanceOhms": 14,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Audeze%20LCD-5/Audeze%20LCD-5%20ParametricEQ.txt",
+    "preampDb": -6,
+    "bands": [
+      {
+        "id": "audeze-lcd-5-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.4,
+        "q": 0.7
+      },
+      {
+        "id": "audeze-lcd-5-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1241,
+        "gainDb": -5.3,
+        "q": 1.03
+      },
+      {
+        "id": "audeze-lcd-5-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6732,
+        "gainDb": 7.7,
+        "q": 0.18
+      },
+      {
+        "id": "audeze-lcd-5-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 121,
+        "gainDb": -2.1,
+        "q": 0.31
+      },
+      {
+        "id": "audeze-lcd-5-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3769,
+        "gainDb": -8.3,
+        "q": 1.07
+      },
+      {
+        "id": "audeze-lcd-5-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -6.3,
+        "q": 0.7
+      },
+      {
+        "id": "audeze-lcd-5-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2190,
+        "gainDb": 1.1,
+        "q": 3.6
+      },
+      {
+        "id": "audeze-lcd-5-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2968,
+        "gainDb": -0.9,
+        "q": 3.35
+      },
+      {
+        "id": "audeze-lcd-5-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4074,
+        "gainDb": 1.3,
+        "q": 4.83
+      },
+      {
+        "id": "audeze-lcd-5-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4981,
+        "gainDb": -1.1,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "hifiman-ananda",
+    "brand": "HiFiMAN",
+    "model": "Ananda",
+    "type": "open-back",
+    "impedanceOhms": 25,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/HIFIMAN%20Ananda/HIFIMAN%20Ananda%20ParametricEQ.txt",
+    "preampDb": -5.6,
+    "bands": [
+      {
+        "id": "hifiman-ananda-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.4,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-ananda-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1755,
+        "gainDb": 5,
+        "q": 1.29
+      },
+      {
+        "id": "hifiman-ananda-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 116,
+        "gainDb": -2.6,
+        "q": 0.27
+      },
+      {
+        "id": "hifiman-ananda-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3131,
+        "gainDb": -3.7,
+        "q": 2.16
+      },
+      {
+        "id": "hifiman-ananda-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 945,
+        "gainDb": -2.1,
+        "q": 3.57
+      },
+      {
+        "id": "hifiman-ananda-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.5,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-ananda-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 572,
+        "gainDb": -0.4,
+        "q": 2.88
+      },
+      {
+        "id": "hifiman-ananda-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5534,
+        "gainDb": 1.9,
+        "q": 5.98
+      },
+      {
+        "id": "hifiman-ananda-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4472,
+        "gainDb": -0.7,
+        "q": 3.39
+      },
+      {
+        "id": "hifiman-ananda-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 67,
+        "gainDb": -0.5,
+        "q": 2.78
+      }
+    ]
+  },
+  {
+    "id": "hifiman-ananda-stealth",
+    "brand": "HiFiMAN",
+    "model": "Ananda Stealth",
+    "type": "open-back",
+    "impedanceOhms": 27,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/HIFIMAN%20Ananda%20Stealth/HIFIMAN%20Ananda%20Stealth%20ParametricEQ.txt",
+    "preampDb": -4.6,
+    "bands": [
+      {
+        "id": "hifiman-ananda-stealth-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 5.7,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-ananda-stealth-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 84,
+        "gainDb": -2.7,
+        "q": 0.32
+      },
+      {
+        "id": "hifiman-ananda-stealth-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2044,
+        "gainDb": 4.1,
+        "q": 2
+      },
+      {
+        "id": "hifiman-ananda-stealth-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3064,
+        "gainDb": -3.3,
+        "q": 2.02
+      },
+      {
+        "id": "hifiman-ananda-stealth-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1428,
+        "gainDb": 2,
+        "q": 3.19
+      },
+      {
+        "id": "hifiman-ananda-stealth-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -4.7,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-ananda-stealth-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6231,
+        "gainDb": -2,
+        "q": 6
+      },
+      {
+        "id": "hifiman-ananda-stealth-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5374,
+        "gainDb": 2.1,
+        "q": 6
+      },
+      {
+        "id": "hifiman-ananda-stealth-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 965,
+        "gainDb": -1.1,
+        "q": 5.99
+      },
+      {
+        "id": "hifiman-ananda-stealth-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 119,
+        "gainDb": 0.3,
+        "q": 2.44
+      }
+    ]
+  },
+  {
+    "id": "hifiman-edition-xs",
+    "brand": "HiFiMAN",
+    "model": "Edition XS",
+    "type": "open-back",
+    "impedanceOhms": 18,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/HIFIMAN%20Edition%20XS/HIFIMAN%20Edition%20XS%20ParametricEQ.txt",
+    "preampDb": -4.8,
+    "bands": [
+      {
+        "id": "hifiman-edition-xs-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 5.8,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-edition-xs-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 87,
+        "gainDb": -2.8,
+        "q": 0.33
+      },
+      {
+        "id": "hifiman-edition-xs-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1896,
+        "gainDb": 4,
+        "q": 1.92
+      },
+      {
+        "id": "hifiman-edition-xs-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2896,
+        "gainDb": -3.7,
+        "q": 3.11
+      },
+      {
+        "id": "hifiman-edition-xs-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1420,
+        "gainDb": 1.3,
+        "q": 3.89
+      },
+      {
+        "id": "hifiman-edition-xs-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -5.8,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-edition-xs-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5585,
+        "gainDb": 1.7,
+        "q": 6
+      },
+      {
+        "id": "hifiman-edition-xs-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 70,
+        "gainDb": -0.4,
+        "q": 2.12
+      },
+      {
+        "id": "hifiman-edition-xs-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 111,
+        "gainDb": 0.4,
+        "q": 1.64
+      },
+      {
+        "id": "hifiman-edition-xs-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 927,
+        "gainDb": -0.9,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "hifiman-arya",
+    "brand": "HiFiMAN",
+    "model": "Arya",
+    "type": "open-back",
+    "impedanceOhms": 32,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/HIFIMAN%20Arya/HIFIMAN%20Arya%20ParametricEQ.txt",
+    "preampDb": -5,
+    "bands": [
+      {
+        "id": "hifiman-arya-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 5.2,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-arya-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1729,
+        "gainDb": 5,
+        "q": 1.47
+      },
+      {
+        "id": "hifiman-arya-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 183,
+        "gainDb": -1.9,
+        "q": 0.36
+      },
+      {
+        "id": "hifiman-arya-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2814,
+        "gainDb": -2.9,
+        "q": 2.64
+      },
+      {
+        "id": "hifiman-arya-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4688,
+        "gainDb": -3.3,
+        "q": 4.56
+      },
+      {
+        "id": "hifiman-arya-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.6,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-arya-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 486,
+        "gainDb": -1.4,
+        "q": 6
+      },
+      {
+        "id": "hifiman-arya-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 567,
+        "gainDb": 1.2,
+        "q": 6
+      },
+      {
+        "id": "hifiman-arya-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6505,
+        "gainDb": -1.5,
+        "q": 5.97
+      },
+      {
+        "id": "hifiman-arya-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5750,
+        "gainDb": 1.4,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "hifiman-he400se",
+    "brand": "HiFiMAN",
+    "model": "HE400se",
+    "type": "open-back",
+    "impedanceOhms": 25,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/HIFIMAN%20HE400se/HIFIMAN%20HE400se%20ParametricEQ.txt",
+    "preampDb": -6,
+    "bands": [
+      {
+        "id": "hifiman-he400se-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.7,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-he400se-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1968,
+        "gainDb": 5.1,
+        "q": 2.37
+      },
+      {
+        "id": "hifiman-he400se-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 861,
+        "gainDb": -2.3,
+        "q": 1.86
+      },
+      {
+        "id": "hifiman-he400se-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 101,
+        "gainDb": -2.4,
+        "q": 0.32
+      },
+      {
+        "id": "hifiman-he400se-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1619,
+        "gainDb": 1.1,
+        "q": 3.53
+      },
+      {
+        "id": "hifiman-he400se-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -2.6,
+        "q": 0.7
+      },
+      {
+        "id": "hifiman-he400se-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 138,
+        "gainDb": 0.7,
+        "q": 1.98
+      },
+      {
+        "id": "hifiman-he400se-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 64,
+        "gainDb": -0.7,
+        "q": 1.95
+      },
+      {
+        "id": "hifiman-he400se-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 251,
+        "gainDb": -0.4,
+        "q": 2.33
+      },
+      {
+        "id": "hifiman-he400se-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 29,
+        "gainDb": 0.5,
+        "q": 2.63
+      }
+    ]
+  },
+  {
+    "id": "shure-srh440",
+    "brand": "Shure",
+    "model": "SRH440",
+    "type": "closed-back",
+    "impedanceOhms": 44,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Shure%20SRH440/Shure%20SRH440%20ParametricEQ.txt",
+    "preampDb": -5.9,
+    "bands": [
+      {
+        "id": "shure-srh440-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 8.6,
+        "q": 0.7
+      },
+      {
+        "id": "shure-srh440-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 63,
+        "gainDb": -6.6,
+        "q": 0.43
+      },
+      {
+        "id": "shure-srh440-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8557,
+        "gainDb": -2.7,
+        "q": 2.72
+      },
+      {
+        "id": "shure-srh440-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3464,
+        "gainDb": 2.5,
+        "q": 1.93
+      },
+      {
+        "id": "shure-srh440-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 219,
+        "gainDb": 3.2,
+        "q": 1.93
+      },
+      {
+        "id": "shure-srh440-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -0.9,
+        "q": 0.7
+      },
+      {
+        "id": "shure-srh440-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 678,
+        "gainDb": 0.8,
+        "q": 1.71
+      },
+      {
+        "id": "shure-srh440-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1746,
+        "gainDb": -1,
+        "q": 2.28
+      },
+      {
+        "id": "shure-srh440-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6183,
+        "gainDb": 1.6,
+        "q": 6
+      },
+      {
+        "id": "shure-srh440-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2398,
+        "gainDb": 0.7,
+        "q": 4.15
+      }
+    ]
+  },
+  {
+    "id": "shure-srh840",
+    "brand": "Shure",
+    "model": "SRH840",
+    "type": "closed-back",
+    "impedanceOhms": 44,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Shure%20SRH840/Shure%20SRH840%20ParametricEQ.txt",
+    "preampDb": -5.8,
+    "bands": [
+      {
+        "id": "shure-srh840-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.2,
+        "q": 0.7
+      },
+      {
+        "id": "shure-srh840-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 107,
+        "gainDb": -8.3,
+        "q": 0.8
+      },
+      {
+        "id": "shure-srh840-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 279,
+        "gainDb": 2.9,
+        "q": 0.36
+      },
+      {
+        "id": "shure-srh840-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 58,
+        "gainDb": 2.4,
+        "q": 4.17
+      },
+      {
+        "id": "shure-srh840-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5991,
+        "gainDb": -1.8,
+        "q": 2.6
+      },
+      {
+        "id": "shure-srh840-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -2,
+        "q": 0.7
+      },
+      {
+        "id": "shure-srh840-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1946,
+        "gainDb": -0.7,
+        "q": 2.63
+      },
+      {
+        "id": "shure-srh840-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 39,
+        "gainDb": -0.4,
+        "q": 3.26
+      },
+      {
+        "id": "shure-srh840-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 261,
+        "gainDb": 0.6,
+        "q": 3.14
+      },
+      {
+        "id": "shure-srh840-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 332,
+        "gainDb": -0.8,
+        "q": 4.7
+      }
+    ]
+  },
+  {
+    "id": "shure-srh1540",
+    "brand": "Shure",
+    "model": "SRH1540",
+    "type": "closed-back",
+    "impedanceOhms": 46,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Shure%20SRH1540/Shure%20SRH1540%20ParametricEQ.txt",
+    "preampDb": -3.4,
+    "bands": [
+      {
+        "id": "shure-srh1540-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 1.9,
+        "q": 0.7
+      },
+      {
+        "id": "shure-srh1540-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 107,
+        "gainDb": -5.7,
+        "q": 0.58
+      },
+      {
+        "id": "shure-srh1540-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 688,
+        "gainDb": 1.7,
+        "q": 0.62
+      },
+      {
+        "id": "shure-srh1540-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6484,
+        "gainDb": 2,
+        "q": 0.31
+      },
+      {
+        "id": "shure-srh1540-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2709,
+        "gainDb": -2.3,
+        "q": 1.97
+      },
+      {
+        "id": "shure-srh1540-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -0.4,
+        "q": 0.7
+      },
+      {
+        "id": "shure-srh1540-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4812,
+        "gainDb": 2,
+        "q": 4.68
+      },
+      {
+        "id": "shure-srh1540-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5940,
+        "gainDb": -2.4,
+        "q": 6
+      },
+      {
+        "id": "shure-srh1540-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 40,
+        "gainDb": -0.6,
+        "q": 2.05
+      },
+      {
+        "id": "shure-srh1540-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 60,
+        "gainDb": 0.8,
+        "q": 4.03
+      }
+    ]
+  },
+  {
+    "id": "shure-srh1840",
+    "brand": "Shure",
+    "model": "SRH1840",
+    "type": "open-back",
+    "impedanceOhms": 65,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Shure%20SRH1840/Shure%20SRH1840%20ParametricEQ.txt",
+    "preampDb": -6.2,
+    "bands": [
+      {
+        "id": "shure-srh1840-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.2,
+        "q": 0.7
+      },
+      {
+        "id": "shure-srh1840-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3060,
+        "gainDb": -4.5,
+        "q": 1.4
+      },
+      {
+        "id": "shure-srh1840-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 581,
+        "gainDb": 2,
+        "q": 0.95
+      },
+      {
+        "id": "shure-srh1840-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4732,
+        "gainDb": 4.2,
+        "q": 3.22
+      },
+      {
+        "id": "shure-srh1840-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 180,
+        "gainDb": -1.2,
+        "q": 0.82
+      },
+      {
+        "id": "shure-srh1840-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.1,
+        "q": 0.7
+      },
+      {
+        "id": "shure-srh1840-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 59,
+        "gainDb": 0.5,
+        "q": 2.87
+      },
+      {
+        "id": "shure-srh1840-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 89,
+        "gainDb": -0.2,
+        "q": 2.05
+      },
+      {
+        "id": "shure-srh1840-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6333,
+        "gainDb": -1,
+        "q": 6
+      },
+      {
+        "id": "shure-srh1840-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7292,
+        "gainDb": 1.3,
+        "q": 5.96
+      }
+    ]
+  },
+  {
+    "id": "austrian-audio-hi-x55",
+    "brand": "Austrian Audio",
+    "model": "Hi-X55",
+    "type": "closed-back",
+    "impedanceOhms": 25,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Austrian%20Audio%20Hi-X55/Austrian%20Audio%20Hi-X55%20ParametricEQ.txt",
+    "preampDb": -6.7,
+    "bands": [
+      {
+        "id": "austrian-audio-hi-x55-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 1.6,
+        "q": 0.7
+      },
+      {
+        "id": "austrian-audio-hi-x55-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 138,
+        "gainDb": -7,
+        "q": 1.32
+      },
+      {
+        "id": "austrian-audio-hi-x55-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2373,
+        "gainDb": 7.7,
+        "q": 1.17
+      },
+      {
+        "id": "austrian-audio-hi-x55-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1284,
+        "gainDb": -7.8,
+        "q": 2.01
+      },
+      {
+        "id": "austrian-audio-hi-x55-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 53,
+        "gainDb": 2.7,
+        "q": 0.8
+      },
+      {
+        "id": "austrian-audio-hi-x55-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -0.9,
+        "q": 0.7
+      },
+      {
+        "id": "austrian-audio-hi-x55-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 472,
+        "gainDb": 2.6,
+        "q": 1.22
+      },
+      {
+        "id": "austrian-audio-hi-x55-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 234,
+        "gainDb": -1.7,
+        "q": 2.33
+      },
+      {
+        "id": "austrian-audio-hi-x55-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 946,
+        "gainDb": -1.7,
+        "q": 3.22
+      },
+      {
+        "id": "austrian-audio-hi-x55-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6612,
+        "gainDb": -1.8,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "austrian-audio-hi-x65",
+    "brand": "Austrian Audio",
+    "model": "Hi-X65",
+    "type": "open-back",
+    "impedanceOhms": 25,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Austrian%20Audio%20Hi-X65/Austrian%20Audio%20Hi-X65%20ParametricEQ.txt",
+    "preampDb": -6.5,
+    "bands": [
+      {
+        "id": "austrian-audio-hi-x65-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 5.4,
+        "q": 0.7
+      },
+      {
+        "id": "austrian-audio-hi-x65-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 236,
+        "gainDb": -2.4,
+        "q": 0.53
+      },
+      {
+        "id": "austrian-audio-hi-x65-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1659,
+        "gainDb": 6.9,
+        "q": 1.76
+      },
+      {
+        "id": "austrian-audio-hi-x65-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 592,
+        "gainDb": -1.5,
+        "q": 1.17
+      },
+      {
+        "id": "austrian-audio-hi-x65-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5982,
+        "gainDb": -4,
+        "q": 3.16
+      },
+      {
+        "id": "austrian-audio-hi-x65-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.5,
+        "q": 0.7
+      },
+      {
+        "id": "austrian-audio-hi-x65-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3426,
+        "gainDb": 2.9,
+        "q": 5.91
+      },
+      {
+        "id": "austrian-audio-hi-x65-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2858,
+        "gainDb": -1.9,
+        "q": 5.45
+      },
+      {
+        "id": "austrian-audio-hi-x65-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4145,
+        "gainDb": -1.5,
+        "q": 6
+      },
+      {
+        "id": "austrian-audio-hi-x65-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 54,
+        "gainDb": -0.2,
+        "q": 1.78
+      }
+    ]
+  },
+  {
+    "id": "philips-shp9500",
+    "brand": "Philips",
+    "model": "SHP9500",
+    "type": "open-back",
+    "impedanceOhms": 32,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Philips%20SHP9500/Philips%20SHP9500%20ParametricEQ.txt",
+    "preampDb": -6.4,
+    "bands": [
+      {
+        "id": "philips-shp9500-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.5,
+        "q": 0.7
+      },
+      {
+        "id": "philips-shp9500-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5734,
+        "gainDb": -5.7,
+        "q": 2.84
+      },
+      {
+        "id": "philips-shp9500-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 110,
+        "gainDb": -3,
+        "q": 0.81
+      },
+      {
+        "id": "philips-shp9500-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2130,
+        "gainDb": 3.7,
+        "q": 2.76
+      },
+      {
+        "id": "philips-shp9500-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 412,
+        "gainDb": 1,
+        "q": 1.39
+      },
+      {
+        "id": "philips-shp9500-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -2.4,
+        "q": 0.7
+      },
+      {
+        "id": "philips-shp9500-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1113,
+        "gainDb": -0.6,
+        "q": 2.07
+      },
+      {
+        "id": "philips-shp9500-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7370,
+        "gainDb": 2.1,
+        "q": 5.98
+      },
+      {
+        "id": "philips-shp9500-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4477,
+        "gainDb": -1.7,
+        "q": 6
+      },
+      {
+        "id": "philips-shp9500-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3566,
+        "gainDb": 1.3,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "philips-fidelio-x2hr",
+    "brand": "Philips",
+    "model": "Fidelio X2HR",
+    "type": "open-back",
+    "impedanceOhms": 30,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Philips%20Fidelio%20X2HR/Philips%20Fidelio%20X2HR%20ParametricEQ.txt",
+    "preampDb": -6.4,
+    "bands": [
+      {
+        "id": "philips-fidelio-x2hr-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 7.8,
+        "q": 0.7
+      },
+      {
+        "id": "philips-fidelio-x2hr-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 64,
+        "gainDb": -7.1,
+        "q": 0.68
+      },
+      {
+        "id": "philips-fidelio-x2hr-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4982,
+        "gainDb": 4.2,
+        "q": 0.79
+      },
+      {
+        "id": "philips-fidelio-x2hr-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5096,
+        "gainDb": -8.2,
+        "q": 2.97
+      },
+      {
+        "id": "philips-fidelio-x2hr-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 29,
+        "gainDb": 1.2,
+        "q": 4.24
+      },
+      {
+        "id": "philips-fidelio-x2hr-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.2,
+        "q": 0.7
+      },
+      {
+        "id": "philips-fidelio-x2hr-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1660,
+        "gainDb": -2.7,
+        "q": 4.61
+      },
+      {
+        "id": "philips-fidelio-x2hr-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 261,
+        "gainDb": -1,
+        "q": 5.02
+      },
+      {
+        "id": "philips-fidelio-x2hr-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2026,
+        "gainDb": 0.9,
+        "q": 4.49
+      },
+      {
+        "id": "philips-fidelio-x2hr-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2996,
+        "gainDb": 1.2,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "koss-porta-pro",
+    "brand": "Koss",
+    "model": "Porta Pro",
+    "type": "open-back",
+    "impedanceOhms": 60,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Koss%20Porta%20Pro/Koss%20Porta%20Pro%20ParametricEQ.txt",
+    "preampDb": -7.9,
+    "bands": [
+      {
+        "id": "koss-porta-pro-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 9.2,
+        "q": 0.7
+      },
+      {
+        "id": "koss-porta-pro-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 83,
+        "gainDb": -8.7,
+        "q": 0.47
+      },
+      {
+        "id": "koss-porta-pro-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3336,
+        "gainDb": 4.3,
+        "q": 4.55
+      },
+      {
+        "id": "koss-porta-pro-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8898,
+        "gainDb": 5.8,
+        "q": 2.75
+      },
+      {
+        "id": "koss-porta-pro-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6711,
+        "gainDb": 4.5,
+        "q": 4.32
+      },
+      {
+        "id": "koss-porta-pro-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 4.5,
+        "q": 0.7
+      },
+      {
+        "id": "koss-porta-pro-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4725,
+        "gainDb": -3.8,
+        "q": 6
+      },
+      {
+        "id": "koss-porta-pro-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1892,
+        "gainDb": -1.6,
+        "q": 2.53
+      },
+      {
+        "id": "koss-porta-pro-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 658,
+        "gainDb": 0.6,
+        "q": 1.45
+      },
+      {
+        "id": "koss-porta-pro-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2756,
+        "gainDb": 1.5,
+        "q": 4.62
+      }
+    ]
+  },
+  {
+    "id": "koss-ksc75",
+    "brand": "Koss",
+    "model": "KSC75",
+    "type": "open-back",
+    "impedanceOhms": 60,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Koss%20KSC75/Koss%20KSC75%20ParametricEQ.txt",
+    "preampDb": -6.3,
+    "bands": [
+      {
+        "id": "koss-ksc75-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 6.2,
+        "q": 0.7
+      },
+      {
+        "id": "koss-ksc75-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 610,
+        "gainDb": 2.2,
+        "q": 0.63
+      },
+      {
+        "id": "koss-ksc75-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2358,
+        "gainDb": -3.4,
+        "q": 1.92
+      },
+      {
+        "id": "koss-ksc75-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 169,
+        "gainDb": -2.3,
+        "q": 0.77
+      },
+      {
+        "id": "koss-ksc75-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 74,
+        "gainDb": 2,
+        "q": 2.94
+      },
+      {
+        "id": "koss-ksc75-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -3,
+        "q": 0.7
+      },
+      {
+        "id": "koss-ksc75-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4033,
+        "gainDb": 3.3,
+        "q": 5.88
+      },
+      {
+        "id": "koss-ksc75-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5191,
+        "gainDb": -3.4,
+        "q": 5.53
+      },
+      {
+        "id": "koss-ksc75-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7220,
+        "gainDb": -1.5,
+        "q": 2.25
+      },
+      {
+        "id": "koss-ksc75-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4517,
+        "gainDb": 0.7,
+        "q": 4.34
+      }
+    ]
+  },
+  {
+    "id": "apple-airpods-max",
+    "brand": "Apple",
+    "model": "AirPods Max",
+    "type": "closed-back",
+    "impedanceOhms": 32,
+    "target": "Harman OE 2018",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/over-ear/Apple%20AirPods%20Max/Apple%20AirPods%20Max%20ParametricEQ.txt",
+    "preampDb": -4.7,
+    "bands": [
+      {
+        "id": "apple-airpods-max-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -3,
+        "q": 0.7
+      },
+      {
+        "id": "apple-airpods-max-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7273,
+        "gainDb": 3.6,
+        "q": 2.41
+      },
+      {
+        "id": "apple-airpods-max-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 218,
+        "gainDb": -2.9,
+        "q": 1.41
+      },
+      {
+        "id": "apple-airpods-max-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1031,
+        "gainDb": -3.2,
+        "q": 0.99
+      },
+      {
+        "id": "apple-airpods-max-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3185,
+        "gainDb": 3.1,
+        "q": 0.56
+      },
+      {
+        "id": "apple-airpods-max-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -5.5,
+        "q": 0.7
+      },
+      {
+        "id": "apple-airpods-max-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 9508,
+        "gainDb": 2.7,
+        "q": 2.2
+      },
+      {
+        "id": "apple-airpods-max-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 66,
+        "gainDb": 0.6,
+        "q": 1.65
+      },
+      {
+        "id": "apple-airpods-max-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4045,
+        "gainDb": 2.1,
+        "q": 5.82
+      },
+      {
+        "id": "apple-airpods-max-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4834,
+        "gainDb": -1.8,
+        "q": 6
+      }
+    ]
+  },
+  {
+    "id": "etymotic-er2xr",
+    "brand": "Etymotic",
+    "model": "ER2XR",
+    "type": "iem",
+    "impedanceOhms": 15,
+    "target": "Harman IE 2019",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/in-ear/Etymotic%20ER2XR/Etymotic%20ER2XR%20ParametricEQ.txt",
+    "preampDb": -5.6,
+    "bands": [
+      {
+        "id": "etymotic-er2xr-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 1.1,
+        "q": 0.7
+      },
+      {
+        "id": "etymotic-er2xr-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8481,
+        "gainDb": 6,
+        "q": 0.99
+      },
+      {
+        "id": "etymotic-er2xr-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2066,
+        "gainDb": -4,
+        "q": 1.19
+      },
+      {
+        "id": "etymotic-er2xr-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 199,
+        "gainDb": -1.7,
+        "q": 1.31
+      },
+      {
+        "id": "etymotic-er2xr-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4446,
+        "gainDb": 1.8,
+        "q": 1.46
+      },
+      {
+        "id": "etymotic-er2xr-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -1.9,
+        "q": 0.7
+      },
+      {
+        "id": "etymotic-er2xr-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 870,
+        "gainDb": 1.4,
+        "q": 1.77
+      },
+      {
+        "id": "etymotic-er2xr-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1339,
+        "gainDb": -1.2,
+        "q": 2.97
+      },
+      {
+        "id": "etymotic-er2xr-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 71,
+        "gainDb": 0.6,
+        "q": 1.61
+      },
+      {
+        "id": "etymotic-er2xr-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 131,
+        "gainDb": -0.4,
+        "q": 2.32
+      }
+    ]
+  },
+  {
+    "id": "etymotic-er4xr",
+    "brand": "Etymotic",
+    "model": "ER4XR",
+    "type": "iem",
+    "impedanceOhms": 45,
+    "target": "Harman IE 2019",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/in-ear/Etymotic%20ER4XR/Etymotic%20ER4XR%20ParametricEQ.txt",
+    "preampDb": -6,
+    "bands": [
+      {
+        "id": "etymotic-er4xr-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 5.4,
+        "q": 0.7
+      },
+      {
+        "id": "etymotic-er4xr-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6978,
+        "gainDb": 6.4,
+        "q": 1.06
+      },
+      {
+        "id": "etymotic-er4xr-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1623,
+        "gainDb": -3.6,
+        "q": 0.52
+      },
+      {
+        "id": "etymotic-er4xr-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 164,
+        "gainDb": -1.4,
+        "q": 0.59
+      },
+      {
+        "id": "etymotic-er4xr-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 806,
+        "gainDb": 2.6,
+        "q": 1.14
+      },
+      {
+        "id": "etymotic-er4xr-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 1.3,
+        "q": 0.7
+      },
+      {
+        "id": "etymotic-er4xr-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 7344,
+        "gainDb": -1.2,
+        "q": 6
+      },
+      {
+        "id": "etymotic-er4xr-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6183,
+        "gainDb": 1,
+        "q": 5.99
+      },
+      {
+        "id": "etymotic-er4xr-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4894,
+        "gainDb": -0.6,
+        "q": 4.37
+      },
+      {
+        "id": "etymotic-er4xr-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1333,
+        "gainDb": -0.2,
+        "q": 4.02
+      }
+    ]
+  },
+  {
+    "id": "moondrop-blessing-2",
+    "brand": "Moondrop",
+    "model": "Blessing 2",
+    "type": "iem",
+    "impedanceOhms": 22,
+    "target": "Harman IE 2019",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/in-ear/Moondrop%20Blessing%202/Moondrop%20Blessing%202%20ParametricEQ.txt",
+    "preampDb": -3.3,
+    "bands": [
+      {
+        "id": "moondrop-blessing-2-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": 3.3,
+        "q": 0.7
+      },
+      {
+        "id": "moondrop-blessing-2-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1788,
+        "gainDb": -3,
+        "q": 0.66
+      },
+      {
+        "id": "moondrop-blessing-2-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 820,
+        "gainDb": 2.2,
+        "q": 1.2
+      },
+      {
+        "id": "moondrop-blessing-2-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 183,
+        "gainDb": -1.4,
+        "q": 0.98
+      },
+      {
+        "id": "moondrop-blessing-2-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4409,
+        "gainDb": 2.4,
+        "q": 0.47
+      },
+      {
+        "id": "moondrop-blessing-2-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -4.5,
+        "q": 0.7
+      },
+      {
+        "id": "moondrop-blessing-2-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4129,
+        "gainDb": 0.9,
+        "q": 3.28
+      },
+      {
+        "id": "moondrop-blessing-2-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2785,
+        "gainDb": -0.8,
+        "q": 3.98
+      },
+      {
+        "id": "moondrop-blessing-2-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1939,
+        "gainDb": 0.5,
+        "q": 3.63
+      },
+      {
+        "id": "moondrop-blessing-2-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1358,
+        "gainDb": -0.4,
+        "q": 4.13
+      }
+    ]
+  },
+  {
+    "id": "moondrop-aria",
+    "brand": "Moondrop",
+    "model": "Aria",
+    "type": "iem",
+    "impedanceOhms": 32,
+    "target": "Harman IE 2019",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/in-ear/Moondrop%20Aria/Moondrop%20Aria%20ParametricEQ.txt",
+    "preampDb": -3.4,
+    "bands": [
+      {
+        "id": "moondrop-aria-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -0.2,
+        "q": 0.7
+      },
+      {
+        "id": "moondrop-aria-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 164,
+        "gainDb": -2.6,
+        "q": 0.92
+      },
+      {
+        "id": "moondrop-aria-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 6460,
+        "gainDb": 3.5,
+        "q": 2.43
+      },
+      {
+        "id": "moondrop-aria-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 659,
+        "gainDb": 1.4,
+        "q": 1.59
+      },
+      {
+        "id": "moondrop-aria-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3108,
+        "gainDb": 0.5,
+        "q": 1.51
+      },
+      {
+        "id": "moondrop-aria-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -5.3,
+        "q": 0.7
+      },
+      {
+        "id": "moondrop-aria-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8665,
+        "gainDb": 2.1,
+        "q": 2.79
+      },
+      {
+        "id": "moondrop-aria-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1408,
+        "gainDb": -0.5,
+        "q": 2.3
+      },
+      {
+        "id": "moondrop-aria-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 54,
+        "gainDb": 0.9,
+        "q": 5.32
+      },
+      {
+        "id": "moondrop-aria-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 31,
+        "gainDb": -0.4,
+        "q": 2.21
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-ie-600",
+    "brand": "Sennheiser",
+    "model": "IE 600",
+    "type": "iem",
+    "impedanceOhms": 18,
+    "target": "Harman IE 2019",
+    "source": "AutoEQ / Oratory1990",
+    "measurementUrl": "https://raw.githubusercontent.com/jaakkopasanen/AutoEq/master/results/oratory1990/in-ear/Sennheiser%20IE%20600/Sennheiser%20IE%20600%20ParametricEQ.txt",
+    "preampDb": -5.3,
+    "bands": [
+      {
+        "id": "sennheiser-ie-600-b1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 105,
+        "gainDb": -2.7,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-ie-600-b2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4374,
+        "gainDb": 5,
+        "q": 1.28
+      },
+      {
+        "id": "sennheiser-ie-600-b3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 196,
+        "gainDb": -1.9,
+        "q": 1.5
+      },
+      {
+        "id": "sennheiser-ie-600-b4",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1727,
+        "gainDb": -2.8,
+        "q": 1.16
+      },
+      {
+        "id": "sennheiser-ie-600-b5",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 798,
+        "gainDb": 1.5,
+        "q": 1.45
+      },
+      {
+        "id": "sennheiser-ie-600-b6",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": -7.6,
+        "q": 0.7
+      },
+      {
+        "id": "sennheiser-ie-600-b7",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 72,
+        "gainDb": 1.4,
+        "q": 1.93
+      },
+      {
+        "id": "sennheiser-ie-600-b8",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 5857,
+        "gainDb": 3.3,
+        "q": 5.8
+      },
+      {
+        "id": "sennheiser-ie-600-b9",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 143,
+        "gainDb": -0.7,
+        "q": 3.18
+      },
+      {
+        "id": "sennheiser-ie-600-b10",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4796,
+        "gainDb": -0.6,
+        "q": 4.12
+      }
+    ]
+  }
+]

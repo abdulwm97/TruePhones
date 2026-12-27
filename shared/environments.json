@@ -1,0 +1,1273 @@
+[
+  {
+    "id": "studio-british",
+    "name": "British Console Room",
+    "category": "studios",
+    "shortLabel": "British",
+    "description": "Classic London tracking/mix room with subtle console-bounce warmth (200–350 Hz), smooth damped highs, and 0.28s decay.",
+    "backdropKey": "british-console",
+    "lowCutHz": 34,
+    "highCutHz": 20000,
+    "colorationBands": [
+      {
+        "id": "br-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 240,
+        "gainDb": 0.8,
+        "q": 1.1
+      },
+      {
+        "id": "br-2",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 11000,
+        "gainDb": -0.6,
+        "q": 0.71
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 5.8,
+      "length": 7,
+      "height": 3.3
+    },
+    "rt60Sec": 0.28,
+    "lowRt60Sec": 0.3,
+    "earlyReflectionGain": 0.28,
+    "earlyReflectionDelaysMs": [
+      4.7,
+      7.2,
+      10.6,
+      14.8,
+      19.3,
+      24.7
+    ],
+    "lateReverbGain": 0.1,
+    "dampingHz": 5800,
+    "defaultCrossfeed": 0.5,
+    "defaultAirPreservation": 0.72,
+    "stereoWidth": 1,
+    "monoSum": false,
+    "microDriverDrive": 0,
+    "makeupGainDb": 0.85
+  },
+  {
+    "id": "studio-la-pop",
+    "name": "LA Pop / Hip-Hop Room",
+    "category": "studios",
+    "shortLabel": "LA Pop",
+    "description": "Spacious West-Coast vocal & mix suite voiced for tight extended sub authority (~30 Hz), crisp top end, and 0.32s decay.",
+    "backdropKey": "la-pop-mains",
+    "lowCutHz": 24,
+    "highCutHz": 20000,
+    "colorationBands": [
+      {
+        "id": "la-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 55,
+        "gainDb": 1.2,
+        "q": 0.65
+      },
+      {
+        "id": "la-2",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10000,
+        "gainDb": 0.5,
+        "q": 0.71
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 7.4,
+      "length": 9.2,
+      "height": 3.8
+    },
+    "rt60Sec": 0.32,
+    "lowRt60Sec": 0.34,
+    "earlyReflectionGain": 0.3,
+    "earlyReflectionDelaysMs": [
+      6.1,
+      9.5,
+      13.7,
+      18.2,
+      23.8,
+      30.1
+    ],
+    "lateReverbGain": 0.11,
+    "dampingHz": 6800,
+    "defaultCrossfeed": 0.5,
+    "defaultAirPreservation": 0.68,
+    "stereoWidth": 1.05,
+    "monoSum": false,
+    "microDriverDrive": 0,
+    "makeupGainDb": 0.75
+  },
+  {
+    "id": "studio-mastering",
+    "name": "Ultra-Linear Mastering Suite",
+    "category": "studios",
+    "shortLabel": "Mastering",
+    "description": "Custom mastering room with surgical ±1 dB flatness (35 Hz–18 kHz), minimal reflections, and tight 0.21s RT60.",
+    "backdropKey": "mastering-suite",
+    "lowCutHz": 22,
+    "highCutHz": 20000,
+    "colorationBands": [
+      {
+        "id": "ms-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 60,
+        "gainDb": 0.1,
+        "q": 1.2
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 6.2,
+      "length": 7.6,
+      "height": 3.8
+    },
+    "rt60Sec": 0.21,
+    "lowRt60Sec": 0.21,
+    "earlyReflectionGain": 0.14,
+    "earlyReflectionDelaysMs": [
+      5.2,
+      7.9,
+      11.6,
+      15.4,
+      19.8,
+      24.9
+    ],
+    "lateReverbGain": 0.05,
+    "dampingHz": 8500,
+    "defaultCrossfeed": 0.33,
+    "defaultAirPreservation": 0.85,
+    "stereoWidth": 1,
+    "monoSum": false,
+    "microDriverDrive": 0,
+    "makeupGainDb": 0.9
+  },
+  {
+    "id": "studio-home",
+    "name": "Home Project Studio",
+    "category": "studios",
+    "shortLabel": "Home Studio",
+    "description": "Compact project room with closer desk/wall reflections, modest bass overhang (~0.42s low RT60), and subtle room modes.",
+    "backdropKey": "home-studio",
+    "lowCutHz": 40,
+    "highCutHz": 19500,
+    "colorationBands": [
+      {
+        "id": "hm-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 115,
+        "gainDb": 1.5,
+        "q": 3
+      },
+      {
+        "id": "hm-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 175,
+        "gainDb": -1.3,
+        "q": 3
+      },
+      {
+        "id": "hm-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 300,
+        "gainDb": 0.8,
+        "q": 2.6
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 3.6,
+      "length": 4.2,
+      "height": 2.6
+    },
+    "rt60Sec": 0.32,
+    "lowRt60Sec": 0.42,
+    "earlyReflectionGain": 0.34,
+    "earlyReflectionDelaysMs": [
+      2.9,
+      4.8,
+      7.9,
+      11.4,
+      15.8,
+      21.2
+    ],
+    "lateReverbGain": 0.14,
+    "dampingHz": 5400,
+    "defaultCrossfeed": 0.65,
+    "defaultAirPreservation": 0.6,
+    "stereoWidth": 0.94,
+    "monoSum": false,
+    "microDriverDrive": 0,
+    "makeupGainDb": 0.8
+  },
+  {
+    "id": "car-luxury",
+    "name": "Luxury Sedan",
+    "category": "cars",
+    "shortLabel": "Luxury Car",
+    "description": "Damped cabin acoustics with smooth 50–70 Hz weight, tight doors, and crisp A-pillar dash tweeters.",
+    "backdropKey": "luxury-sedan",
+    "lowCutHz": 38,
+    "highCutHz": 16800,
+    "colorationBands": [
+      {
+        "id": "cl-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 62,
+        "gainDb": 3.4,
+        "q": 1.1
+      },
+      {
+        "id": "cl-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 480,
+        "gainDb": -1.4,
+        "q": 1.4
+      },
+      {
+        "id": "cl-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 4200,
+        "gainDb": 1.8,
+        "q": 1.5
+      },
+      {
+        "id": "cl-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 11500,
+        "gainDb": -1.2,
+        "q": 0.7
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 1.8,
+      "length": 3,
+      "height": 1.25
+    },
+    "rt60Sec": 0.16,
+    "lowRt60Sec": 0.22,
+    "earlyReflectionGain": 0.4,
+    "earlyReflectionDelaysMs": [
+      1.9,
+      3.1,
+      4.7,
+      6.2,
+      8.9,
+      11.4
+    ],
+    "lateReverbGain": 0.08,
+    "dampingHz": 4800,
+    "defaultCrossfeed": 0.65,
+    "defaultAirPreservation": 0.35,
+    "stereoWidth": 0.88,
+    "monoSum": false,
+    "microDriverDrive": 0.15,
+    "makeupGainDb": 1.25
+  },
+  {
+    "id": "car-hatchback",
+    "name": "Compact Hatchback",
+    "category": "cars",
+    "shortLabel": "Hatchback",
+    "description": "Small untamed cabin with boomy 90–130 Hz door-panel resonance, nasal mids, and dull factory tweeters.",
+    "backdropKey": "compact-hatchback",
+    "lowCutHz": 58,
+    "highCutHz": 12800,
+    "colorationBands": [
+      {
+        "id": "ch-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 108,
+        "gainDb": 5.4,
+        "q": 1.5
+      },
+      {
+        "id": "ch-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 320,
+        "gainDb": -2,
+        "q": 1.3
+      },
+      {
+        "id": "ch-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1450,
+        "gainDb": 2.1,
+        "q": 1.6
+      },
+      {
+        "id": "ch-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 6800,
+        "gainDb": -4.2,
+        "q": 0.7
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 1.65,
+      "length": 2.55,
+      "height": 1.2
+    },
+    "rt60Sec": 0.19,
+    "lowRt60Sec": 0.26,
+    "earlyReflectionGain": 0.46,
+    "earlyReflectionDelaysMs": [
+      1.6,
+      2.7,
+      4.1,
+      5.8,
+      7.9,
+      10.6
+    ],
+    "lateReverbGain": 0.1,
+    "dampingHz": 3900,
+    "defaultCrossfeed": 0.79,
+    "defaultAirPreservation": 0.22,
+    "stereoWidth": 0.78,
+    "monoSum": false,
+    "microDriverDrive": 0.32,
+    "makeupGainDb": 1.45
+  },
+  {
+    "id": "car-suv-sub",
+    "name": "SUV w/ Trunk Sub",
+    "category": "cars",
+    "shortLabel": "SUV w/ Sub",
+    "description": "Large cabin volume with a heavy 40–65 Hz trunk subwoofer lift to expose unruly sub-bass energy.",
+    "backdropKey": "suv-trunk-sub",
+    "lowCutHz": 30,
+    "highCutHz": 15200,
+    "colorationBands": [
+      {
+        "id": "cs-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 54,
+        "gainDb": 6.8,
+        "q": 1.15
+      },
+      {
+        "id": "cs-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 195,
+        "gainDb": -1.6,
+        "q": 1.4
+      },
+      {
+        "id": "cs-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3400,
+        "gainDb": 1.5,
+        "q": 1.4
+      },
+      {
+        "id": "cs-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 9800,
+        "gainDb": -2.4,
+        "q": 0.7
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 2,
+      "length": 3.6,
+      "height": 1.45
+    },
+    "rt60Sec": 0.24,
+    "lowRt60Sec": 0.34,
+    "earlyReflectionGain": 0.42,
+    "earlyReflectionDelaysMs": [
+      2.2,
+      3.6,
+      5.4,
+      7.6,
+      10.3,
+      13.8
+    ],
+    "lateReverbGain": 0.11,
+    "dampingHz": 4500,
+    "defaultCrossfeed": 0.65,
+    "defaultAirPreservation": 0.28,
+    "stereoWidth": 0.85,
+    "monoSum": false,
+    "microDriverDrive": 0.22,
+    "makeupGainDb": 1
+  },
+  {
+    "id": "phone-flagship",
+    "name": "Flagship Stereo Phone",
+    "category": "phones-portable",
+    "shortLabel": "Flagship",
+    "description": "Modern dual-speaker handset with narrow stereo image, 250 Hz roll-off, and DSP-tightened upper mids.",
+    "backdropKey": "flagship-stereo-phone",
+    "lowCutHz": 250,
+    "highCutHz": 12000,
+    "colorationBands": [
+      {
+        "id": "pf-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 420,
+        "gainDb": -3.8,
+        "q": 0.71
+      },
+      {
+        "id": "pf-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 1350,
+        "gainDb": 2.8,
+        "q": 1.2
+      },
+      {
+        "id": "pf-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3600,
+        "gainDb": 2.2,
+        "q": 1.7
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 3.4,
+      "length": 4.2,
+      "height": 2.6
+    },
+    "rt60Sec": 0.24,
+    "lowRt60Sec": 0.26,
+    "earlyReflectionGain": 0.26,
+    "earlyReflectionDelaysMs": [
+      2.6,
+      4.4,
+      7.1,
+      10.2,
+      13.8,
+      17.6
+    ],
+    "lateReverbGain": 0.08,
+    "dampingHz": 4800,
+    "defaultCrossfeed": 0.79,
+    "defaultAirPreservation": 0.2,
+    "stereoWidth": 0.42,
+    "monoSum": false,
+    "microDriverDrive": 0.45,
+    "makeupGainDb": 1.95
+  },
+  {
+    "id": "phone-budget-mono",
+    "name": "Budget Mono Phone",
+    "category": "phones-portable",
+    "shortLabel": "Budget Mono",
+    "description": "Single tiny mono speaker with steep 350 Hz roll-off, harsh 2 kHz bite, and aggressive excursion clipping.",
+    "backdropKey": "budget-mono-phone",
+    "lowCutHz": 350,
+    "highCutHz": 9200,
+    "colorationBands": [
+      {
+        "id": "pb-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 560,
+        "gainDb": -6.2,
+        "q": 0.71
+      },
+      {
+        "id": "pb-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2000,
+        "gainDb": 5.4,
+        "q": 1.4
+      },
+      {
+        "id": "pb-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3400,
+        "gainDb": 2.8,
+        "q": 2
+      },
+      {
+        "id": "pb-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 6500,
+        "gainDb": -3.2,
+        "q": 0.7
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 3.4,
+      "length": 4.2,
+      "height": 2.6
+    },
+    "rt60Sec": 0.28,
+    "lowRt60Sec": 0.28,
+    "earlyReflectionGain": 0.28,
+    "earlyReflectionDelaysMs": [
+      2.8,
+      4.9,
+      7.6,
+      11.2,
+      14.9,
+      18.8
+    ],
+    "lateReverbGain": 0.09,
+    "dampingHz": 4000,
+    "defaultCrossfeed": 0.95,
+    "defaultAirPreservation": 0.14,
+    "stereoWidth": 0,
+    "monoSum": true,
+    "microDriverDrive": 0.72,
+    "makeupGainDb": -0.7
+  },
+  {
+    "id": "portable-laptop",
+    "name": "Laptop Speakers",
+    "category": "phones-portable",
+    "shortLabel": "Laptop",
+    "description": "Thin palmrest speakers with desk-bounce comb tone, boxy 500 Hz resonance, and limited low-end projection.",
+    "backdropKey": "laptop-speakers",
+    "lowCutHz": 185,
+    "highCutHz": 14000,
+    "colorationBands": [
+      {
+        "id": "lp-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 280,
+        "gainDb": -4,
+        "q": 0.71
+      },
+      {
+        "id": "lp-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 510,
+        "gainDb": 4.2,
+        "q": 2.1
+      },
+      {
+        "id": "lp-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2400,
+        "gainDb": 2,
+        "q": 1.6
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 3.8,
+      "length": 4.6,
+      "height": 2.7
+    },
+    "rt60Sec": 0.3,
+    "lowRt60Sec": 0.34,
+    "earlyReflectionGain": 0.32,
+    "earlyReflectionDelaysMs": [
+      1.5,
+      3.2,
+      5.8,
+      9.1,
+      13.4,
+      18
+    ],
+    "lateReverbGain": 0.09,
+    "dampingHz": 5000,
+    "defaultCrossfeed": 0.65,
+    "defaultAirPreservation": 0.25,
+    "stereoWidth": 0.62,
+    "monoSum": false,
+    "microDriverDrive": 0.42,
+    "makeupGainDb": 1.45
+  },
+  {
+    "id": "portable-bluetooth",
+    "name": "Bluetooth Speaker",
+    "category": "phones-portable",
+    "shortLabel": "Bluetooth",
+    "description": "Portable wireless radiator with hyped 90–110 Hz upper-bass bump, recessed lower mids, and noticeable limiter squeeze.",
+    "backdropKey": "bluetooth-speaker",
+    "lowCutHz": 78,
+    "highCutHz": 14800,
+    "colorationBands": [
+      {
+        "id": "bt-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 100,
+        "gainDb": 5.2,
+        "q": 1.35
+      },
+      {
+        "id": "bt-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 440,
+        "gainDb": -2.4,
+        "q": 1.4
+      },
+      {
+        "id": "bt-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3200,
+        "gainDb": 2.2,
+        "q": 1.5
+      },
+      {
+        "id": "bt-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 9000,
+        "gainDb": -1.8,
+        "q": 0.7
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 4.2,
+      "length": 5.2,
+      "height": 2.8
+    },
+    "rt60Sec": 0.34,
+    "lowRt60Sec": 0.38,
+    "earlyReflectionGain": 0.3,
+    "earlyReflectionDelaysMs": [
+      3.3,
+      5.6,
+      8.9,
+      12.6,
+      17.1,
+      22.8
+    ],
+    "lateReverbGain": 0.11,
+    "dampingHz": 4600,
+    "defaultCrossfeed": 0.79,
+    "defaultAirPreservation": 0.22,
+    "stereoWidth": 0.48,
+    "monoSum": false,
+    "microDriverDrive": 0.62,
+    "makeupGainDb": -0.15
+  },
+  {
+    "id": "venue-club-pa",
+    "name": "Nightclub PA",
+    "category": "club-home",
+    "shortLabel": "Club PA",
+    "description": "High-SPL enclosed dancefloor rig with heavy 60–120 Hz pressure, mono lows <140 Hz, crisp horn presence, and 1.0s tail.",
+    "backdropKey": "nightclub-pa",
+    "lowCutHz": 32,
+    "highCutHz": 16500,
+    "colorationBands": [
+      {
+        "id": "cp-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 64,
+        "gainDb": 6.2,
+        "q": 0.85
+      },
+      {
+        "id": "cp-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 280,
+        "gainDb": -2,
+        "q": 1.3
+      },
+      {
+        "id": "cp-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2800,
+        "gainDb": 2.8,
+        "q": 1.25
+      },
+      {
+        "id": "cp-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 10500,
+        "gainDb": -2,
+        "q": 0.71
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 14,
+      "length": 22,
+      "height": 5.5
+    },
+    "rt60Sec": 1,
+    "lowRt60Sec": 1.15,
+    "earlyReflectionGain": 0.44,
+    "earlyReflectionDelaysMs": [
+      9.4,
+      15.2,
+      23.6,
+      34.8,
+      46.2,
+      61.5
+    ],
+    "lateReverbGain": 0.24,
+    "dampingHz": 4400,
+    "defaultCrossfeed": 0.65,
+    "defaultAirPreservation": 0.24,
+    "stereoWidth": 0.9,
+    "monoSum": false,
+    "microDriverDrive": 0.2,
+    "monoLowHz": 140,
+    "makeupGainDb": 0.6,
+    "altMode": {
+      "id": "dj-booth",
+      "label": "DJ Booth",
+      "lowCutHz": 42,
+      "highCutHz": 17500,
+      "rt60Sec": 0.45,
+      "lowRt60Sec": 0.52,
+      "earlyReflectionGain": 0.3,
+      "lateReverbGain": 0.12,
+      "dampingHz": 5600,
+      "stereoWidth": 0.96,
+      "monoLowHz": 110,
+      "microDriverDrive": 0.16,
+      "makeupGainDb": 0.6,
+      "colorationBands": [
+        {
+          "id": "dj-1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 62,
+          "gainDb": 2.4,
+          "q": 1.1
+        },
+        {
+          "id": "dj-2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 180,
+          "gainDb": -2.8,
+          "q": 1.4
+        },
+        {
+          "id": "dj-3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 2200,
+          "gainDb": 2.6,
+          "q": 1.3
+        },
+        {
+          "id": "dj-4",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 4800,
+          "gainDb": 1.2,
+          "q": 1.5
+        }
+      ]
+    }
+  },
+  {
+    "id": "home-tv-soundbar",
+    "name": "Living Room TV / Soundbar",
+    "category": "club-home",
+    "shortLabel": "TV Soundbar",
+    "description": "Reflective domestic room (0.55s RT60) with downward/front soundbar EQ, scooped mids, and dialogue lift.",
+    "backdropKey": "living-room-soundbar",
+    "lowCutHz": 105,
+    "highCutHz": 14500,
+    "colorationBands": [
+      {
+        "id": "tv-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 145,
+        "gainDb": 2.4,
+        "q": 1.4
+      },
+      {
+        "id": "tv-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 680,
+        "gainDb": -3.1,
+        "q": 1.1
+      },
+      {
+        "id": "tv-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3200,
+        "gainDb": 2.6,
+        "q": 1.5
+      },
+      {
+        "id": "tv-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 9500,
+        "gainDb": -2.2,
+        "q": 0.7
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 5,
+      "length": 6.2,
+      "height": 2.7
+    },
+    "rt60Sec": 0.55,
+    "lowRt60Sec": 0.65,
+    "earlyReflectionGain": 0.38,
+    "earlyReflectionDelaysMs": [
+      6.4,
+      10.8,
+      16.2,
+      23.5,
+      31.4,
+      41
+    ],
+    "lateReverbGain": 0.17,
+    "dampingHz": 4900,
+    "defaultCrossfeed": 0.65,
+    "defaultAirPreservation": 0.28,
+    "stereoWidth": 0.72,
+    "monoSum": false,
+    "microDriverDrive": 0.28,
+    "makeupGainDb": 1.85,
+    "altMode": {
+      "id": "hifi-bookshelves",
+      "label": "Hi-Fi Bookshelves",
+      "lowCutHz": 38,
+      "highCutHz": 18500,
+      "rt60Sec": 0.48,
+      "lowRt60Sec": 0.56,
+      "earlyReflectionGain": 0.34,
+      "lateReverbGain": 0.15,
+      "dampingHz": 6200,
+      "stereoWidth": 1.08,
+      "microDriverDrive": 0.12,
+      "makeupGainDb": 0.45,
+      "colorationBands": [
+        {
+          "id": "hf-1",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 68,
+          "gainDb": 3.2,
+          "q": 0.9
+        },
+        {
+          "id": "hf-2",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 115,
+          "gainDb": 1.4,
+          "q": 1.2
+        },
+        {
+          "id": "hf-3",
+          "enabled": true,
+          "type": "peaking",
+          "freq": 520,
+          "gainDb": -0.8,
+          "q": 1.1
+        },
+        {
+          "id": "hf-4",
+          "enabled": true,
+          "type": "highshelf",
+          "freq": 10500,
+          "gainDb": -0.6,
+          "q": 0.7
+        }
+      ]
+    }
+  },
+  {
+    "id": "home-earbuds",
+    "name": "Consumer Earbuds",
+    "category": "club-home",
+    "shortLabel": "Earbuds",
+    "description": "In-ear consumer tuning with V-shaped bass/treble hype, intimate 0.08s seal, and 0% acoustic crossfeed.",
+    "backdropKey": "consumer-earbuds",
+    "lowCutHz": 24,
+    "highCutHz": 18800,
+    "colorationBands": [
+      {
+        "id": "eb-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 100,
+        "gainDb": 4.4,
+        "q": 0.71
+      },
+      {
+        "id": "eb-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 900,
+        "gainDb": -2.2,
+        "q": 0.9
+      },
+      {
+        "id": "eb-3",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 7200,
+        "gainDb": 3.8,
+        "q": 0.71
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 1,
+      "length": 1,
+      "height": 1
+    },
+    "rt60Sec": 0.08,
+    "lowRt60Sec": 0.08,
+    "earlyReflectionGain": 0,
+    "earlyReflectionDelaysMs": [
+      1.1,
+      1.8,
+      2.7,
+      3.8,
+      5.1,
+      6.6
+    ],
+    "lateReverbGain": 0,
+    "dampingHz": 8500,
+    "defaultCrossfeed": 0,
+    "defaultAirPreservation": 0.78,
+    "stereoWidth": 1,
+    "monoSum": false,
+    "microDriverDrive": 0.35,
+    "makeupGainDb": -1.8
+  },
+  {
+    "id": "classic-large-studio",
+    "name": "Classic Large-Room Studio",
+    "category": "studios",
+    "shortLabel": "Classic Large",
+    "description": "Abbey Road / Ocean Way style large control room with warm console acoustics (~7.5 ms ER) and 0.38s decay.",
+    "backdropKey": "classic-large-studio",
+    "lowCutHz": 30,
+    "highCutHz": 20000,
+    "colorationBands": [
+      {
+        "id": "cls-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 180,
+        "gainDb": 0.7,
+        "q": 1.1
+      },
+      {
+        "id": "cls-2",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 11500,
+        "gainDb": -0.3,
+        "q": 0.71
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 8.6,
+      "length": 10.8,
+      "height": 4.4
+    },
+    "rt60Sec": 0.38,
+    "lowRt60Sec": 0.42,
+    "earlyReflectionGain": 0.28,
+    "earlyReflectionDelaysMs": [
+      7.5,
+      11.4,
+      16.2,
+      22.1,
+      28.9,
+      36.4
+    ],
+    "lateReverbGain": 0.13,
+    "dampingHz": 6200,
+    "defaultCrossfeed": 0.5,
+    "defaultAirPreservation": 0.7,
+    "stereoWidth": 1.04,
+    "monoSum": false,
+    "microDriverDrive": 0,
+    "makeupGainDb": 0.8
+  },
+  {
+    "id": "over-ear-anc",
+    "name": "Over-Ear ANC Headphones",
+    "category": "phones-portable",
+    "shortLabel": "Over-Ear ANC",
+    "description": "Consumer Bluetooth ANC cans with +5 dB bass shelf, recessed presence, zero crosstalk, and mild driver warmth.",
+    "backdropKey": "over-ear-anc",
+    "lowCutHz": 20,
+    "highCutHz": 18500,
+    "colorationBands": [
+      {
+        "id": "anc-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 90,
+        "gainDb": 5,
+        "q": 0.71
+      },
+      {
+        "id": "anc-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 200,
+        "gainDb": 1.5,
+        "q": 1.2
+      },
+      {
+        "id": "anc-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 3000,
+        "gainDb": -2.5,
+        "q": 1.1
+      },
+      {
+        "id": "anc-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 9500,
+        "gainDb": -1.5,
+        "q": 0.71
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 1,
+      "length": 1,
+      "height": 1
+    },
+    "rt60Sec": 0.05,
+    "lowRt60Sec": 0.05,
+    "earlyReflectionGain": 0,
+    "earlyReflectionDelaysMs": [
+      1.1,
+      1.8,
+      2.7,
+      3.8,
+      5.1,
+      6.6
+    ],
+    "lateReverbGain": 0,
+    "dampingHz": 8500,
+    "defaultCrossfeed": 0,
+    "defaultAirPreservation": 0.78,
+    "stereoWidth": 1,
+    "monoSum": false,
+    "microDriverDrive": 0.18,
+    "makeupGainDb": 0.15
+  },
+  {
+    "id": "studio-closed-back",
+    "name": "Classic Studio Closed-Backs",
+    "category": "phones-portable",
+    "shortLabel": "Closed-Backs",
+    "description": "Tracking/monitoring closed-backs with tight bass lift, crisp 8.4 kHz sibilance check, and zero room bleed.",
+    "backdropKey": "studio-closed-back",
+    "lowCutHz": 20,
+    "highCutHz": 20000,
+    "colorationBands": [
+      {
+        "id": "scb-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 70,
+        "gainDb": 2.5,
+        "q": 0.71
+      },
+      {
+        "id": "scb-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 400,
+        "gainDb": -1,
+        "q": 1.2
+      },
+      {
+        "id": "scb-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 8400,
+        "gainDb": 3,
+        "q": 2.2
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 1,
+      "length": 1,
+      "height": 1
+    },
+    "rt60Sec": 0.05,
+    "lowRt60Sec": 0.05,
+    "earlyReflectionGain": 0,
+    "earlyReflectionDelaysMs": [
+      1.1,
+      1.8,
+      2.7,
+      3.8,
+      5.1,
+      6.6
+    ],
+    "lateReverbGain": 0,
+    "dampingHz": 8500,
+    "defaultCrossfeed": 0,
+    "defaultAirPreservation": 0.85,
+    "stereoWidth": 1,
+    "monoSum": false,
+    "microDriverDrive": 0.04,
+    "makeupGainDb": -0.45
+  },
+  {
+    "id": "outdoor-festival",
+    "name": "Outdoor Festival Mainstage",
+    "category": "club-home",
+    "shortLabel": "Festival PA",
+    "description": "Open-air FOH line-array rig with clean deep sub throw, minimal reflections, mono lows <140 Hz, and distance air roll-off.",
+    "backdropKey": "outdoor-festival",
+    "lowCutHz": 26,
+    "highCutHz": 12000,
+    "colorationBands": [
+      {
+        "id": "of-1",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 43,
+        "gainDb": 7.1,
+        "q": 2
+      },
+      {
+        "id": "of-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 250,
+        "gainDb": -3.6,
+        "q": 0.95
+      },
+      {
+        "id": "of-3",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2800,
+        "gainDb": 0.4,
+        "q": 1.4
+      },
+      {
+        "id": "of-4",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 7000,
+        "gainDb": -5.5,
+        "q": 0.71
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 45,
+      "length": 80,
+      "height": 20
+    },
+    "rt60Sec": 0.22,
+    "lowRt60Sec": 0.35,
+    "earlyReflectionGain": 0.01,
+    "earlyReflectionDelaysMs": [
+      28,
+      44,
+      62,
+      78,
+      94,
+      110
+    ],
+    "lateReverbGain": 0.11,
+    "dampingHz": 3200,
+    "defaultCrossfeed": 0.5,
+    "defaultAirPreservation": 0.04,
+    "stereoWidth": 1.06,
+    "monoSum": false,
+    "monoLowHz": 140,
+    "microDriverDrive": 0.21,
+    "makeupGainDb": 1.9
+  },
+  {
+    "id": "cafe-ceiling",
+    "name": "Café / Retail Ceiling Speakers",
+    "category": "club-home",
+    "shortLabel": "Café Ceiling",
+    "description": "Distributed 70V overhead ceiling speakers in a reverberant hard-surface café (pure mono, 140 Hz roll-off, 0.65s tail).",
+    "backdropKey": "cafe-ceiling",
+    "lowCutHz": 140,
+    "highCutHz": 11500,
+    "colorationBands": [
+      {
+        "id": "cf-1",
+        "enabled": true,
+        "type": "lowshelf",
+        "freq": 240,
+        "gainDb": -2.8,
+        "q": 0.71
+      },
+      {
+        "id": "cf-2",
+        "enabled": true,
+        "type": "peaking",
+        "freq": 2100,
+        "gainDb": 2.5,
+        "q": 1.1
+      },
+      {
+        "id": "cf-3",
+        "enabled": true,
+        "type": "highshelf",
+        "freq": 6800,
+        "gainDb": -4.5,
+        "q": 0.71
+      }
+    ],
+    "roomSizeMeters": {
+      "width": 11,
+      "length": 14,
+      "height": 3.4
+    },
+    "rt60Sec": 0.65,
+    "lowRt60Sec": 0.7,
+    "earlyReflectionGain": 0.38,
+    "earlyReflectionDelaysMs": [
+      7.8,
+      13.4,
+      21,
+      30.2,
+      41.5,
+      54
+    ],
+    "lateReverbGain": 0.2,
+    "dampingHz": 4200,
+    "defaultCrossfeed": 0,
+    "defaultAirPreservation": 0.18,
+    "stereoWidth": 0,
+    "monoSum": true,
+    "microDriverDrive": 0.34,
+    "makeupGainDb": 3.3
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "2.0": {
+    "id": "2.0",
+    "name": "2.0 Stereo Reference",
+    "shortName": "2.0",
+    "description": "Classic ITU equilateral ±30° stereo triangle.",
+    "speakers": [
+      { "id": "L", "label": "L", "channelIndex": 0, "azimuthDeg": -30, "elevationDeg": 0, "distanceMeters": 1.8, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "R", "label": "R", "channelIndex": 1, "azimuthDeg": 30, "elevationDeg": 0, "distanceMeters": 1.8, "isLfe": false, "defaultGainDb": 0 }
+    ]
+  },
+  "5.1": {
+    "id": "5.1",
+    "name": "5.1 ITU-R BS.2051 Surround",
+    "shortName": "5.1",
+    "description": "Standard surround monitoring: Front L/C/R, LFE, and Surrounds at ±110°.",
+    "speakers": [
+      { "id": "L", "label": "L", "channelIndex": 0, "azimuthDeg": -30, "elevationDeg": 0, "distanceMeters": 2.2, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "R", "label": "R", "channelIndex": 1, "azimuthDeg": 30, "elevationDeg": 0, "distanceMeters": 2.2, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "C", "label": "C", "channelIndex": 2, "azimuthDeg": 0, "elevationDeg": 0, "distanceMeters": 2.2, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "LFE", "label": "LFE", "channelIndex": 3, "azimuthDeg": 0, "elevationDeg": -10, "distanceMeters": 2.2, "isLfe": true, "defaultGainDb": 0 },
+      { "id": "Ls", "label": "Ls", "channelIndex": 4, "azimuthDeg": -110, "elevationDeg": 0, "distanceMeters": 2.2, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Rs", "label": "Rs", "channelIndex": 5, "azimuthDeg": 110, "elevationDeg": 0, "distanceMeters": 2.2, "isLfe": false, "defaultGainDb": 0 }
+    ]
+  },
+  "7.1": {
+    "id": "7.1",
+    "name": "7.1 Surround Array",
+    "shortName": "7.1",
+    "description": "Full ear-level ring with Front L/C/R, LFE, Side Surrounds ±90°, and Rear Surrounds ±145°.",
+    "speakers": [
+      { "id": "L", "label": "L", "channelIndex": 0, "azimuthDeg": -30, "elevationDeg": 0, "distanceMeters": 2.3, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "R", "label": "R", "channelIndex": 1, "azimuthDeg": 30, "elevationDeg": 0, "distanceMeters": 2.3, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "C", "label": "C", "channelIndex": 2, "azimuthDeg": 0, "elevationDeg": 0, "distanceMeters": 2.3, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "LFE", "label": "LFE", "channelIndex": 3, "azimuthDeg": 0, "elevationDeg": -10, "distanceMeters": 2.3, "isLfe": true, "defaultGainDb": 0 },
+      { "id": "Ls", "label": "Ls", "channelIndex": 4, "azimuthDeg": -90, "elevationDeg": 0, "distanceMeters": 2.3, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Rs", "label": "Rs", "channelIndex": 5, "azimuthDeg": 90, "elevationDeg": 0, "distanceMeters": 2.3, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Lrs", "label": "Lrs", "channelIndex": 6, "azimuthDeg": -145, "elevationDeg": 0, "distanceMeters": 2.3, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Rrs", "label": "Rrs", "channelIndex": 7, "azimuthDeg": 145, "elevationDeg": 0, "distanceMeters": 2.3, "isLfe": false, "defaultGainDb": 0 }
+    ]
+  },
+  "7.1.4": {
+    "id": "7.1.4",
+    "name": "7.1.4 Spatial / Atmos-Style Bed",
+    "shortName": "7.1.4",
+    "description": "12-channel immersive array combining a 7.1 bed with 4 overhead height speakers at ±45°/±135° (+40° elevation).",
+    "speakers": [
+      { "id": "L", "label": "L", "channelIndex": 0, "azimuthDeg": -30, "elevationDeg": 0, "distanceMeters": 2.4, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "R", "label": "R", "channelIndex": 1, "azimuthDeg": 30, "elevationDeg": 0, "distanceMeters": 2.4, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "C", "label": "C", "channelIndex": 2, "azimuthDeg": 0, "elevationDeg": 0, "distanceMeters": 2.4, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "LFE", "label": "LFE", "channelIndex": 3, "azimuthDeg": 0, "elevationDeg": -10, "distanceMeters": 2.4, "isLfe": true, "defaultGainDb": 0 },
+      { "id": "Ls", "label": "Ls", "channelIndex": 4, "azimuthDeg": -90, "elevationDeg": 0, "distanceMeters": 2.4, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Rs", "label": "Rs", "channelIndex": 5, "azimuthDeg": 90, "elevationDeg": 0, "distanceMeters": 2.4, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Lrs", "label": "Lrs", "channelIndex": 6, "azimuthDeg": -145, "elevationDeg": 0, "distanceMeters": 2.4, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Rrs", "label": "Rrs", "channelIndex": 7, "azimuthDeg": 145, "elevationDeg": 0, "distanceMeters": 2.4, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Ltf", "label": "Ltf", "channelIndex": 8, "azimuthDeg": -45, "elevationDeg": 40, "distanceMeters": 2.6, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Rtf", "label": "Rtf", "channelIndex": 9, "azimuthDeg": 45, "elevationDeg": 40, "distanceMeters": 2.6, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Ltr", "label": "Ltr", "channelIndex": 10, "azimuthDeg": -135, "elevationDeg": 40, "distanceMeters": 2.6, "isLfe": false, "defaultGainDb": 0 },
+      { "id": "Rtr", "label": "Rtr", "channelIndex": 11, "azimuthDeg": 135, "elevationDeg": 40, "distanceMeters": 2.6, "isLfe": false, "defaultGainDb": 0 }
+    ]
+  }
+}
