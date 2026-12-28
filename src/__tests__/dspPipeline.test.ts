@@ -1583,11 +1583,15 @@ describe('Layer 1: Signal-Level DSP QA (44.1 / 48 / 96 kHz)', () => {
     const outOfPhase = runBalance(0, true);
     expect(outOfPhase.lastMeter.phaseCorrelation).toBeLessThan(-0.99);
 
-    // Static C++20 parity verification: autoBypassOnExport APVTS param gates isNonRealtime()
+    // Static C++20 parity verification: hidden autoBypassOnExport removed, manual bypass & IR wiring intact
     const cppPath = path.resolve(process.cwd(), 'vst3/Source/PluginProcessor.cpp');
     const cppSrc = fs.readFileSync(cppPath, 'utf8');
-    expect(cppSrc).toContain('"autoBypassOnExport"');
-    expect(cppSrc).toContain('if (autoBypassExport && isNonRealtime())');
+    expect(cppSrc).not.toContain('autoBypassOnExport');
+    expect(cppSrc).not.toContain('isNonRealtime');
+    expect(cppSrc).toContain('"bypassed"');
+    expect(cppSrc).toContain('loadCustomHRIRFile');
+    expect(cppSrc).toContain('clearCustomHRIRFile');
+    expect(cppSrc).toContain('setValueNotifyingHost(1.0f)');
     expect(cppSrc).toContain('"balanceDb"');
     expect(cppSrc).toContain('room.processBalance(wetL, wetR);');
   });

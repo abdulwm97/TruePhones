@@ -77,13 +77,20 @@ TruePhonesAudioProcessorEditor::TruePhonesAudioProcessorEditor(TruePhonesAudioPr
     addAndMakeVisible(importAutoEqBtn);
 
     importIrBtn.onClick = [this] {
-        fileChooser = std::make_unique<juce::FileChooser>("Select Stereo HRIR .wav", juce::File{}, "*.wav");
+        fileChooser = std::make_unique<juce::FileChooser>("Select Stereo IR .wav", juce::File{}, "*.wav");
         fileChooser->launchAsync(juce::FileBrowserComponent::openMode | juce::FileBrowserComponent::canSelectFiles,
             [this](const juce::FileChooser& fc) {
-                audioProcessor.loadCustomHRIRFile(fc.getResult());
+                if (audioProcessor.loadCustomHRIRFile(fc.getResult())) curveView.repaint();
             });
     };
     addAndMakeVisible(importIrBtn);
+
+    clearIrBtn.onClick = [this] {
+        audioProcessor.clearCustomHRIRFile();
+        curveView.repaint();
+    };
+    clearIrBtn.setEnabled(audioProcessor.hasCustomHRIRLoaded() || audioProcessor.isCustomIRActive());
+    addAndMakeVisible(clearIrBtn);
 
     addAndMakeVisible(bypassBtn);
     bypassAtt = std::make_unique<juce::AudioProcessorValueTreeState::ButtonAttachment>(
@@ -104,6 +111,7 @@ TruePhonesAudioProcessorEditor::TruePhonesAudioProcessorEditor(TruePhonesAudioPr
     configureSlider(pinnaSlider, pinnaLabel, "Pinna Notch (Hz)");
 
     depthAtt = std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(audioProcessor.apvts, "correctionDepth", depthSlider);
+    depthSlider.onValueChange = [this] { curveView.repaint(); };
     airAtt = std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(audioProcessor.apvts, "airPreservation", airSlider);
     crossfeedAtt = std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(audioProcessor.apvts, "crossfeed", crossfeedSlider);
     ambienceAtt = std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(audioProcessor.apvts, "roomAmbience", ambienceSlider);
@@ -154,15 +162,17 @@ void TruePhonesAudioProcessorEditor::resized() {
     area.removeFromTop(10);
 
     auto actionRow = area.removeFromTop(30);
-    importAutoEqBtn.setBounds(actionRow.removeFromLeft(155));
-    actionRow.removeFromLeft(8);
-    importIrBtn.setBounds(actionRow.removeFromLeft(165));
-    actionRow.removeFromLeft(8);
-    targetCurveBox.setBounds(actionRow.removeFromLeft(160));
-    actionRow.removeFromLeft(8);
-    forceDfBtn.setBounds(actionRow.removeFromLeft(140));
-    actionRow.removeFromLeft(8);
-    upmixBtn.setBounds(actionRow.removeFromLeft(130));
+    importAutoEqBtn.setBounds(actionRow.removeFromLeft(145));
+    actionRow.removeFromLeft(6);
+    importIrBtn.setBounds(actionRow.removeFromLeft(148));
+    actionRow.removeFromLeft(6);
+    clearIrBtn.setBounds(actionRow.removeFromLeft(66));
+    actionRow.removeFromLeft(6);
+    targetCurveBox.setBounds(actionRow.removeFromLeft(152));
+    actionRow.removeFromLeft(6);
+    forceDfBtn.setBounds(actionRow.removeFromLeft(134));
+    actionRow.removeFromLeft(6);
+    upmixBtn.setBounds(actionRow.removeFromLeft(118));
 
     area.removeFromTop(14);
     auto placeRow = [&](juce::Label& l, juce::Slider& s) {
@@ -187,12 +197,13 @@ void TruePhonesAudioProcessorEditor::timerCallback() {
     const float pk = audioProcessor.meterPeakDb.load();
     const float gr = audioProcessor.meterGrDb.load();
     const float hr = audioProcessor.meterHeadroomDb.load();
-    const bool off = audioProcessor.meterOfflineBypass.load();
+    const bool irActive = audioProcessor.isCustomIRActive();
+    clearIrBtn.setEnabled(audioProcessor.hasCustomHRIRLoaded() || irActive);
 
     statusLabel.setText(
         "IN: " + juce::String(inL, 1) + " LUFS  |  OUT: " + juce::String(outL, 1) +
         " LUFS  |  TP: " + juce::String(pk, 1) + " dB  |  LIM GR: -" + juce::String(gr, 1) +
         " dB  |  HEADROOM: " + juce::String(hr, 1) + " dB" +
-        (off ? "  [OFFLINE AUTO-BYPASSED]" : ""),
+        (irActive ? "  |  IR: ACTIVE" : ""),
         juce::dontSendNotification);
 }

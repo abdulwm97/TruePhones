@@ -3,11 +3,10 @@
 Native DAW plugin companion to the TruePhones Desktop App, ready to compile as **VST3** and **Standalone** on Windows and macOS.
 
 ## Key Features
-- **Visible Calibration EQ Curve** + 16-band RBJ biquad chain + one-click **AutoEQ / Oratory1990 `.txt` import**
+- **Visible Calibration EQ Curve** + 24-band RBJ biquad chain + one-click **AutoEQ / Oratory1990 `.txt` import**
 - **Phase-Safe Virtual Room Engine** with **HF Air Preservation** crossover (prevents muffled highs & stereo smearing)
 - **Personalized HRTF** (Woodworth ITD, head-shadow ILD, dual pinna notches, torso bounce) + **custom stereo `.wav` HRIR convolution** (`juce::dsp::Convolution`)
 - **Multichannel Input Buses**: `2.0 Stereo`, `5.1`, `7.1`, and `7.1.4` Atmos-style downmix to binaural stereo (with optional stereo upmix + 120 Hz LFE management)
-- **Automatic Offline Render Bypass**: checks `isNonRealtime()` so your DAW never bakes headphone calibration into bounced mixes
 - **Zero-Clipping Auto-Headroom + 2 ms Lookahead Peak Limiter** + **K-weighted Loudness-Matched Bypass**
 
 ## Building Locally (Windows)

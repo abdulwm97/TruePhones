@@ -86,8 +86,6 @@ juce::AudioProcessorValueTreeState::ParameterLayout TruePhonesAudioProcessor::cr
     p.push_back(std::make_unique<juce::AudioParameterBool>(
         juce::ParameterID("loudnessMatchedBypass", 1), "Loudness-Matched Bypass", true));
     p.push_back(std::make_unique<juce::AudioParameterBool>(
-        juce::ParameterID("autoBypassOnExport", 1), "Auto-Bypass on Export", true));
-    p.push_back(std::make_unique<juce::AudioParameterBool>(
         juce::ParameterID("bypassed", 1), "Bypass", false));
 
     // Pro Monitor Controller
@@ -140,6 +138,8 @@ void TruePhonesAudioProcessor::prepareToPlay(double sampleRate, int samplesPerBl
     lastLayoutIdx = -1;
     lastTargetCurveIdx = -1;
     lastForceDfActive = false;
+    lastRoomEnabled = true;
+    lastRoomTone = -1.0f;
     lastDepth = -1.0f;
     lastDetailDepth = -1.0f;
     lastHeadWidth = -1.0;
@@ -201,7 +201,26 @@ bool TruePhonesAudioProcessor::importAutoEQFile(const juce::File& file) {
 bool TruePhonesAudioProcessor::loadCustomHRIRFile(const juce::File& file) {
     if (!file.existsAsFile()) return false;
     hrtf.loadCustomWavIR(file);
-    return hrtf.hasCustomIR();
+    if (!hrtf.hasCustomIR()) return false;
+    if (auto* param = apvts.getParameter("useCustomIR")) {
+        param->beginChangeGesture();
+        param->setValueNotifyingHost(1.0f);
+        param->endChangeGesture();
+    }
+    return true;
+}
+
+void TruePhonesAudioProcessor::clearCustomHRIRFile() {
+    hrtf.clearCustomIR();
+    if (auto* param = apvts.getParameter("useCustomIR")) {
+        param->beginChangeGesture();
+        param->setValueNotifyingHost(0.0f);
+        param->endChangeGesture();
+    }
+}
+
+bool TruePhonesAudioProcessor::isCustomIRActive() const noexcept {
+    return apvts.getRawParameterValue("useCustomIR")->load() > 0.5f && hrtf.hasCustomIR();
 }
 
 void TruePhonesAudioProcessor::setBand(size_t index, const truephones::EQBand& band) {
@@ -219,7 +238,7 @@ std::array<truephones::EQBand, truephones::BiquadChain::kMaxBands> TruePhonesAud
 }
 
 truephones::TargetCurveId TruePhonesAudioProcessor::resolveEffectiveTargetCurve() const noexcept {
-    const bool useIR = apvts.getRawParameterValue("useCustomIR")->load() > 0.5f && hrtf.hasCustomIR();
+    const bool useIR = isCustomIRActive();
     const bool forceDf = apvts.getRawParameterValue("brirForceDiffuseField")->load() > 0.5f;
     if (useIR && forceDf) return truephones::TargetCurveId::DiffuseField;
     const int idx = std::clamp(
@@ -258,7 +277,7 @@ double TruePhonesAudioProcessor::evaluateTotalEqDb(double freqHz) const {
 }
 
 void TruePhonesAudioProcessor::syncDspFromParams() noexcept {
-    // Wait-free calibration band + target curve + auto-headroom update (only recomputed when dirty)
+    // Wait-free calibration band + target curve update (only recomputed when dirty)
     const uint32_t ver = bandVersion.load(std::memory_order_acquire);
     const float depth = apvts.getRawParameterValue("correctionDepth")->load();
     const float detailDepth = apvts.getRawParameterValue("detailDepth")->load();
@@ -266,16 +285,16 @@ void TruePhonesAudioProcessor::syncDspFromParams() noexcept {
     const int targetIdx = std::clamp(
         static_cast<int>(apvts.getRawParameterValue("targetCurve")->load()), 0, 3);
     const bool forceDfActive =
-        apvts.getRawParameterValue("useCustomIR")->load() > 0.5f
-        && hrtf.hasCustomIR()
+        isCustomIRActive()
         && apvts.getRawParameterValue("brirForceDiffuseField")->load() > 0.5f;
 
-    if (ver != lastBandVersion
+    const bool calDirty = ver != lastBandVersion
         || std::abs(depth - lastDepth) > 1e-4f
         || std::abs(detailDepth - lastDetailDepth) > 1e-4f
-        || autoHr != lastAutoHr
         || targetIdx != lastTargetCurveIdx
-        || forceDfActive != lastForceDfActive) {
+        || forceDfActive != lastForceDfActive;
+
+    if (calDirty) {
         const int cur = activeBankIdx.load(std::memory_order_acquire);
         const auto& bank = bandBanks[static_cast<size_t>(cur)];
         const auto effTarget = forceDfActive
@@ -285,14 +304,9 @@ void TruePhonesAudioProcessor::syncDspFromParams() noexcept {
         buildEffectiveBands(bank, effTarget, combined);
         calChain.updateBands(combined.bands, combined.count, depth, detailDepth);
 
-        const double hrDb = autoHr ? -std::min(18.0, calChain.computePeakBoostDb() + 0.5) : 0.0;
-        currentHeadroomLinear = static_cast<float>(std::pow(10.0, hrDb / 20.0));
-        meterHeadroomDb.store(static_cast<float>(hrDb), std::memory_order_relaxed);
-
         lastBandVersion = ver;
         lastDepth = depth;
         lastDetailDepth = detailDepth;
-        lastAutoHr = autoHr;
         lastTargetCurveIdx = targetIdx;
         lastForceDfActive = forceDfActive;
     }
@@ -302,10 +316,12 @@ void TruePhonesAudioProcessor::syncDspFromParams() noexcept {
         static_cast<int>(apvts.getRawParameterValue("studioSpeaker")->load()), 0, 4);
     const int venueModeIdx = std::clamp(
         static_cast<int>(apvts.getRawParameterValue("venueMode")->load()), 0, 1);
+    const bool roomOn = apvts.getRawParameterValue("roomEnabled")->load() > 0.5f;
+    const float roomTone = apvts.getRawParameterValue("roomTone")->load();
+    const bool roomDirty = roomIdx != lastRoomIdx || speakerIdx != lastSpeakerIdx || venueModeIdx != lastVenueModeIdx;
     const auto& rooms = truephones::getBuiltinRooms();
     const auto& studioSpeakers = truephones::getBuiltinStudioSpeakers();
-    if ((roomIdx != lastRoomIdx || speakerIdx != lastSpeakerIdx || venueModeIdx != lastVenueModeIdx)
-        && roomIdx >= 0 && roomIdx < static_cast<int>(rooms.size())) {
+    if (roomDirty && roomIdx >= 0 && roomIdx < static_cast<int>(rooms.size())) {
         const auto& preset = rooms[static_cast<size_t>(roomIdx)];
         const truephones::VenueAltMode* altMode =
             (preset.isConsumer && venueModeIdx == 1) ? truephones::getVenueAltMode(preset.id) : nullptr;
@@ -328,12 +344,26 @@ void TruePhonesAudioProcessor::syncDspFromParams() noexcept {
         apvts.getRawParameterValue("airPreservation")->load(),
         apvts.getRawParameterValue("stereoWidth")->load(),
         apvts.getRawParameterValue("monoSum")->load() > 0.5f,
-        apvts.getRawParameterValue("roomEnabled")->load() > 0.5f,
+        roomOn,
         apvts.getRawParameterValue("speakerTrimDb")->load(),
         apvts.getRawParameterValue("outputTiltDb")->load(),
         apvts.getRawParameterValue("balanceDb")->load(),
-        apvts.getRawParameterValue("roomTone")->load(),
+        roomTone,
         apvts.getRawParameterValue("monitorSingleCenter")->load() > 0.5f);
+
+    // Match JS headroom formula in src/dsp/loudness.ts (zero-allocation)
+    if (calDirty || roomDirty || autoHr != lastAutoHr || roomOn != lastRoomEnabled
+        || std::abs(roomTone - lastRoomTone) > 1e-4f) {
+        const double calPeak = calChain.computePeakBoostDb();
+        const double colPeak = roomOn ? room.computeColorationPeakBoostDb() : 0.0;
+        const double totalBoost = calPeak + colPeak * 0.75 + ((calPeak > 0.1 || colPeak > 0.1) ? 0.5 : 0.0);
+        const double hrDb = autoHr ? -std::min(18.0, std::round(totalBoost * 10.0) / 10.0) : 0.0;
+        currentHeadroomLinear = static_cast<float>(std::pow(10.0, hrDb / 20.0));
+        meterHeadroomDb.store(static_cast<float>(hrDb), std::memory_order_relaxed);
+        lastAutoHr = autoHr;
+        lastRoomEnabled = roomOn;
+        lastRoomTone = roomTone;
+    }
 
     const double headWidth = apvts.getRawParameterValue("headWidthCm")->load();
     const double pinnaHz = apvts.getRawParameterValue("pinnaNotch1Hz")->load();
@@ -365,14 +395,6 @@ void TruePhonesAudioProcessor::syncDspFromParams() noexcept {
 void TruePhonesAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, juce::MidiBuffer&) {
     juce::ScopedNoDenormals noDenormals;
 
-    // Automatic offline render safeguard (never bake headphone correction into bounced mixes!)
-    const bool autoBypassExport = apvts.getRawParameterValue("autoBypassOnExport")->load() > 0.5f;
-    if (autoBypassExport && isNonRealtime()) {
-        meterOfflineBypass.store(true, std::memory_order_relaxed);
-        return;
-    }
-    meterOfflineBypass.store(false, std::memory_order_relaxed);
-
     syncDspFromParams();
 
     const int totalSamples = buffer.getNumSamples();
@@ -388,7 +410,7 @@ void TruePhonesAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, ju
     const bool lufsMatch = apvts.getRawParameterValue("loudnessMatchedBypass")->load() > 0.5f;
     const bool limOn = apvts.getRawParameterValue("limiterEnabled")->load() > 0.5f;
     const float ceilingDb = apvts.getRawParameterValue("limiterCeilingDb")->load();
-    const bool useIR = apvts.getRawParameterValue("useCustomIR")->load() > 0.5f && hrtf.hasCustomIR();
+    const bool useIR = isCustomIRActive();
 
     truephones::MonitorController::Params monParams;
     monParams.mono = apvts.getRawParameterValue("monitorMono")->load() > 0.5f;

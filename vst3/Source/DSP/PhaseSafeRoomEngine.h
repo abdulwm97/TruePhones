@@ -613,6 +613,21 @@ public:
         R = std::isfinite(R) ? flushDenormal(R * smoothBalR) : 0.0f;
     }
 
+    double computeColorationPeakBoostDb() const noexcept {
+        double maxDb = 0.0;
+        constexpr int kPoints = 128;
+        const double logMin = std::log10(20.0);
+        const double logMax = std::log10(20000.0);
+        for (int i = 0; i < kPoints; ++i) {
+            const double f = std::pow(10.0, logMin + (double(i) / (kPoints - 1)) * (logMax - logMin));
+            double sum = 0.0;
+            for (size_t j = 0; j < colorCount; ++j)
+                sum += colorTargets[j].magnitudeDb(f, sampleRate);
+            maxDb = std::max(maxDb, sum);
+        }
+        return maxDb;
+    }
+
     inline void processOutputTilt(float& L, float& R) noexcept {
         if (!tiltActive) return;
         const double ta = tiltCoeffAlpha;

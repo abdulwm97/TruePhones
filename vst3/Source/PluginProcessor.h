@@ -50,6 +50,9 @@ public:
     void selectBuiltinHeadphone(int index);
     bool importAutoEQFile(const juce::File& file);
     bool loadCustomHRIRFile(const juce::File& file);
+    void clearCustomHRIRFile();
+    bool isCustomIRActive() const noexcept;
+    bool hasCustomHRIRLoaded() const noexcept { return hrtf.hasCustomIR(); }
     void setBand(size_t index, const truephones::EQBand& band);
     std::array<truephones::EQBand, truephones::BiquadChain::kMaxBands> getBands() const;
     size_t getBandCount() const { return bandBanks[static_cast<size_t>(activeBankIdx.load(std::memory_order_acquire))].count; }
@@ -62,7 +65,6 @@ public:
     std::atomic<float> meterPeakDb { -96.0f };
     std::atomic<float> meterGrDb { 0.0f };
     std::atomic<float> meterHeadroomDb { 0.0f };
-    std::atomic<bool>  meterOfflineBypass { false };
 
 private:
     static juce::AudioProcessorValueTreeState::ParameterLayout createParameters();
@@ -94,6 +96,8 @@ private:
     float lastDepth = -1.0f;
     float lastDetailDepth = -1.0f;
     bool lastAutoHr = true;
+    bool lastRoomEnabled = true;
+    float lastRoomTone = -1.0f;
     double lastHeadWidth = -1.0;
     double lastPinnaHz = -1.0;
     double lastPinnaDepth = -1.0;

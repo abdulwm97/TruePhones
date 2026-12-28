@@ -117,6 +117,8 @@ public:
         convolution.process(ctx);
     }
 
+    void clearCustomIR() noexcept { hasLoadedIR.store(false, std::memory_order_release); }
+
     bool hasCustomIR() const { return hasLoadedIR.load(std::memory_order_acquire); }
 
 private:

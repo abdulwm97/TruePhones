@@ -28,7 +28,8 @@ private:
 
     juce::ComboBox headphoneBox, roomBox, layoutBox, targetCurveBox;
     juce::TextButton importAutoEqBtn { "Import AutoEQ .txt" };
-    juce::TextButton importIrBtn { "Load Custom HRIR .wav" };
+    juce::TextButton importIrBtn { "Load Custom IR .wav" };
+    juce::TextButton clearIrBtn { "Clear IR" };
     juce::ToggleButton bypassBtn { "Bypass (LUFS Match)" };
     juce::ToggleButton upmixBtn { "Upmix Stereo" };
     juce::ToggleButton forceDfBtn { "Force DF (BRIR)" };
